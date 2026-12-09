@@ -6,8 +6,19 @@
 <title>Your free cards are on the way</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect x=%2216%22 y=%2212%22 width=%2268%22 height=%2278%22 rx=%2214%22 fill=%22%238EC5E8%22/><path d=%22M26 62a24 24 0 0 1 48 0%22 fill=%22none%22 stroke=%22%23F08A5D%22 stroke-width=%227%22 stroke-linecap=%22round%22/><path d=%22M34 62a16 16 0 0 1 32 0%22 fill=%22none%22 stroke=%22%23F7C548%22 stroke-width=%227%22 stroke-linecap=%22round%22/><path d=%22M42 62a8 8 0 0 1 16 0%22 fill=%22none%22 stroke=%22%239ACB9F%22 stroke-width=%227%22 stroke-linecap=%22round%22/></svg>">
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
-<!-- META PIXEL: paste the base code here, then keep the line below -->
-<script>if (window.fbq) fbq('track', 'CompleteRegistration');</script>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2724499314655033');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2724499314655033&ev=PageView&noscript=1"></noscript>
+<!-- End Meta Pixel -->
+<script>if (window.fbq && new URLSearchParams(location.search).get('checkout_id')) fbq('track', 'CompleteRegistration');</script>
 <style>
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #FBF7F0; color: #253047; font: 18px/1.6 "Figtree", system-ui, sans-serif; padding: 24px; box-sizing: border-box; }
   .box { background: #fff; border-radius: 28px; padding: 40px 28px; max-width: 520px; text-align: center; box-shadow: 0 14px 34px rgba(43,49,80,.12); }
