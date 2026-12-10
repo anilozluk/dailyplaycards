@@ -19,7 +19,7 @@ fbq('track', 'PageView');
 </script>
 <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=2724499314655033&ev=PageView&noscript=1"></noscript>
 <!-- End Meta Pixel -->
-<script>if (window.fbq && new URLSearchParams(location.search).get('checkout_id')) fbq('track', 'CompleteRegistration');</script>
+<script>(function(){var id=new URLSearchParams(location.search).get('checkout_id');if(!window.fbq||!id)return;try{if(localStorage.getItem('dpc_reg'))return;localStorage.setItem('dpc_reg','1')}catch(e){}fbq('track','CompleteRegistration',{},{eventID:id})})();</script>
 <style>
   body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #FBF7F0; color: #253047; font: 18px/1.6 "Figtree", system-ui, sans-serif; padding: 24px; box-sizing: border-box; }
   .box { background: #fff; border-radius: 28px; padding: 40px 28px; max-width: 520px; text-align: center; box-shadow: 0 14px 34px rgba(43,49,80,.12); }
