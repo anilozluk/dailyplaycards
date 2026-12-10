@@ -2,16 +2,17 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Daily Play Cards: 15 minutes of screen-free play, planned for you</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Cdefs%3E%3ClinearGradient id=%22dpcb%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%236EC6FF%22/%3E%3Cstop offset=%221%22 stop-color=%22%232F7BEA%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22dpch%22 cx=%220.3%22 cy=%220.2%22 r=%220.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23FFFFFF%22 stop-opacity=%220.45%22/%3E%3Cstop offset=%220.6%22 stop-color=%22%23FFFFFF%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect x=%2212%22 y=%2210%22 width=%2276%22 height=%2282%22 rx=%2222%22 fill=%22url%28%23dpcb%29%22/%3E%3Crect x=%2212%22 y=%2210%22 width=%2276%22 height=%2282%22 rx=%2222%22 fill=%22url%28%23dpch%29%22/%3E%3Cpath d=%22M24 68a26 26 0 0 1 52 0%22 fill=%22none%22 stroke=%22%23FF6B45%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M32 68a18 18 0 0 1 36 0%22 fill=%22none%22 stroke=%22%23FFC21F%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M40 68a10 10 0 0 1 20 0%22 fill=%22none%22 stroke=%22%233CC58A%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="claude:search" content="A sales landing page for Daily Play Cards, a daily screen-free play card program for children aged 3 to 5. Visitors flip through sample activity cards, try a short placement quiz, see a family progress area and the one-time price, and can request five free cards. Warm cream background with sky-blue, butter-yellow, coral and sage accents, a rainbow-card logo and rounded Baloo 2 headings, like a friendly preschool product website.">
 <meta name="description" content="A daily play card for ages 3 to 5, made with things already in your kitchen and matched to your child's level. Pay once, no subscription.">
+<meta property="og:title" content="Daily Play Cards: 15 minutes of screen-free play, planned for you">
+<meta property="og:description" content="Screen-free play cards for ages 3 to 5. Try five free.">
+<meta property="og:image" content="https://dailyplaycards.com/logo-square.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
-
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
 <!-- Meta Pixel -->
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
@@ -26,373 +27,567 @@ fbq('track', 'PageView');
 <!-- End Meta Pixel -->
 
 <style>
-  :root {
-    --milk: #FBF7F0;
-    --ink: #253047;
-    --soft: #5A607E;
-    --berry: #E8744A;
-    --berry-dark: #C2552C;
-    --butter: #F7C548;
-    --sage: #9ACB9F;
-    --sky: #8EC5E8;
-    --blush: #FDE6DA;
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; animation: none !important; } }
-  body { margin: 0; overflow-x: hidden; background: var(--milk); color: var(--ink); font: 18px/1.6 "Figtree", system-ui, sans-serif; }
-  h1, h2, h3 { font-family: "Baloo 2", system-ui, sans-serif; line-height: 1.1; margin: 0; font-weight: 700; letter-spacing: -0.01em; }
-  h1 { font-size: clamp(2.3rem, 7vw, 3.8rem); font-weight: 700; }
-  h2 { font-size: clamp(1.75rem, 4.6vw, 2.5rem); }
-  h3 { font-size: 1.25rem; }
-  p { margin: 0 0 1em; }
-  a { color: inherit; }
-  :focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; border-radius: 6px; }
-  .wrap { max-width: 1060px; margin: 0 auto; padding-left: 20px; padding-right: 20px; }
-  .block { padding-top: 72px; padding-bottom: 72px; }
-  .center { text-align: center; }
-  .sub { color: var(--soft); font-size: 1.12rem; max-width: 34em; }
-  .center .sub { margin-left: auto; margin-right: auto; }
+:root{
+  --ink:#253047; --ink2:#5A607E; --cream:#FBF7F0; --sky:#DDEFFF; --skyd:#3FA9F5;
+  --coral:#FF6B45; --sun:#FFC21F; --green:#3CC58A; --paper:#FFFFFF; --line:#E8E1D4;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:400 17px/1.55 "Figtree",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.01em;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--skyd);outline-offset:3px;border-radius:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;background:var(--sun);color:var(--ink);font:700 18px/1 "Baloo 2";padding:18px 28px 15px;border-radius:999px;text-decoration:none;box-shadow:0 5px 0 #D99A00;transition:transform .15s,box-shadow .15s;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 7px 0 #D99A00}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #D99A00}
 
-  .btn { display: inline-block; font: 700 1.08rem/1 "Figtree", sans-serif; padding: 18px 28px; border-radius: 999px; border: 0; background: var(--butter); color: var(--ink); text-decoration: none; cursor: pointer; box-shadow: 0 6px 0 #D9A21F; transition: transform .12s ease, box-shadow .12s ease; }
-  .btn:hover { transform: translateY(-1px); }
-  .btn:active { transform: translateY(4px); box-shadow: 0 2px 0 #D9A21F; }
-  .btn.ghost { background: #fff; color: var(--ink); box-shadow: 0 6px 0 rgba(43,49,80,.18); border: 2px solid var(--ink); }
+header{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(16px,4vw,40px);pointer-events:none}
+header>*{pointer-events:auto}
+header{transition:background .3s,box-shadow .3s}
+header.scrolled{background:rgba(251,247,240,.88);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(37,48,71,.06);pointer-events:auto}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 22px/1 "Baloo 2"}
+.logo svg{width:38px;height:38px}
+.play{background:linear-gradient(90deg,#FF6B45,#FFC21F 45%,#3CC58A 75%,#3FA9F5);-webkit-background-clip:text;background-clip:text;color:transparent}
+header .btn{padding:12px 18px 10px;font-size:15px;box-shadow:0 3px 0 #D99A00}
 
-  /* header */
-  header { padding-top: 18px; padding-bottom: 18px; display: flex; align-items: center; justify-content: space-between; }
-  .logo { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font: 700 1.45rem/1 "Baloo 2", sans-serif; }
-  .logo svg { width: 44px; height: 44px; }
-  header nav a { font-weight: 700; text-decoration: none; font-size: 1rem; }
+.hero{min-height:100svh;background:var(--sky);display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:20px;padding:110px clamp(20px,5vw,72px) 70px;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(46px,6.4vw,88px);max-width:9.5em}
+.hero p{font-size:clamp(18px,1.6vw,21px);max-width:30em;color:var(--ink2);margin:22px 0 30px}
+.hero .small{font-size:15px;margin:16px 0 0}
+.fan{position:relative;height:min(560px,70svh);perspective:1200px}
+.mini{position:absolute;left:50%;top:50%;width:300px;height:400px;margin:-200px 0 0 -150px;background:var(--paper);border-radius:26px;box-shadow:0 24px 50px -18px rgba(37,48,71,.35);padding:22px;display:flex;flex-direction:column;will-change:transform}
+.mini .tag{align-self:flex-start;font:700 13px/1 "Figtree";padding:7px 11px;border-radius:999px}
+.mini h3{font-size:30px;margin:12px 0 4px}
+.mini .art{flex:1;border-radius:18px;margin-top:10px;overflow:hidden}
+.mini .art svg{width:100%;height:100%;display:block}
+.art g.a{transform-box:fill-box;transform-origin:50% 0}
+.art .bob{animation:abob 1.8s ease-in-out infinite}
+@keyframes abob{50%{transform:translateY(-9px)}}
+.art .swing{animation:aswing 2.4s ease-in-out infinite}
+@keyframes aswing{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+.art .stk{animation:astk 4.2s cubic-bezier(.3,1.4,.5,1) infinite both}
+@keyframes astk{0%,6%{transform:translateY(-70px);opacity:0}16%,84%{transform:none;opacity:1}96%,100%{transform:none;opacity:0}}
+.scrollhint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font:600 14px/1 "Figtree";color:var(--ink2);display:flex;flex-direction:column;align-items:center;gap:6px}
+.scrollhint svg{animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(5px)}}
 
-  /* hero */
-  .hero { display: grid; gap: 44px; align-items: center; padding-top: 20px; padding-bottom: 60px; }
-  @media (min-width: 900px) { .hero { grid-template-columns: 1.05fr .95fr; } }
-  .hero .sub { margin: 18px 0 28px; }
-  .pay-once { margin-top: 18px; font-size: 1rem; color: var(--soft); display: flex; align-items: center; gap: 8px; }
-  .pay-once svg { flex: none; }
+.reel{padding:70px 0 80px;background:var(--cream);overflow:hidden}
+.reel h2{font-size:clamp(34px,4vw,54px);padding:0 clamp(20px,5vw,72px);max-width:14em}
+.reel p.sub{padding:0 clamp(20px,5vw,72px);color:var(--ink2);font-size:19px;margin:14px 0 34px;max-width:32em}
+.row{overflow:hidden;padding:10px 0}
+.track{display:flex;gap:16px;width:max-content;animation:marq 60s linear infinite}
+.row.r2 .track{animation-direction:reverse;animation-duration:70s}
+.reel:hover .track{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.chip{width:210px;height:128px;background:var(--paper);border-radius:20px;padding:14px 16px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 10px 24px -16px rgba(37,48,71,.3);flex:none}
+.chip:nth-child(odd){transform:rotate(-1.5deg)} .chip:nth-child(even){transform:rotate(1.5deg)}
+.chip .tag{align-self:flex-start;font:700 12px/1 "Figtree";padding:6px 10px;border-radius:99px}
+.chip b{font:800 22px/1.05 "Baloo 2"}
+.chip small{color:var(--ink2);font-size:13px}
 
-  .stage { position: relative; max-width: 430px; width: calc(100% - 20px); margin: 0 auto; }
-  .blob { position: absolute; inset: -22px -10px -30px -16px; background: var(--blush); border-radius: 46% 54% 52% 48% / 52% 44% 56% 48%; z-index: 0; }
-  .card { position: relative; z-index: 1; background: #fff; border-radius: 26px; padding: 22px 24px 24px; box-shadow: 0 18px 40px rgba(43,49,80,.14); transform: rotate(-2deg); transition: opacity .2s ease, transform .3s ease; }
-  .card.swap { opacity: 0; transform: rotate(-2deg) translateY(10px); }
-  .card-top { display: flex; justify-content: flex-start; padding-right: 70px; align-items: center; gap: 10px; margin-bottom: 10px; }
-  .tag { font-weight: 700; font-size: .9rem; padding: 6px 12px; border-radius: 999px; background: var(--butter); }
-  .mins { font-weight: 700; font-size: .9rem; color: var(--soft); display: inline-flex; gap: 6px; align-items: center; }
-  .card-art { height: 96px; display: flex; align-items: center; justify-content: center; gap: 6px; background: #FFF4E2; border-radius: 18px; margin-bottom: 14px; }
-  .card-art svg { height: 70px; width: auto; }
-  .card h3 { font-size: 1.6rem; margin-bottom: 4px; }
-  .need { color: var(--soft); font-size: 1rem; margin-bottom: 8px; }
-  .card ol { padding-left: 1.2em; margin: 0 0 12px; }
-  .card li { margin-bottom: 4px; }
-  .tweak { font-size: .95rem; background: #F2F8F4; border-radius: 12px; padding: 10px 12px; }
-  .sticker { position: absolute; z-index: 2; right: -10px; top: -26px; width: 92px; height: 92px; border-radius: 50%; background: var(--sage); color: #fff; display: grid; place-items: center; text-align: center; font: 600 .92rem/1.1 "Baloo 2", sans-serif; transform: rotate(10deg); box-shadow: 0 6px 14px rgba(43,49,80,.15); }
-  .deck-btn { position: relative; z-index: 2; display: flex; justify-content: center; margin-top: 30px; }
+.stack{position:relative;background:var(--cream)}
+.stage{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:1fr minmax(340px,560px);gap:clamp(24px,5vw,80px);align-items:center;padding:80px clamp(20px,5vw,72px) 30px;overflow:hidden}
+.side .count{font:700 15px/1 "Figtree";color:var(--ink2);margin-bottom:14px}
+.side h2{font-size:clamp(40px,5vw,68px);max-width:8.5em}
+.side p{font-size:19px;color:var(--ink2);max-width:26em;margin:18px 0 22px}
+.side .swap{transition:opacity .25s,transform .25s}
+.side .swap.out{opacity:0;transform:translateY(8px)}
+.tip{display:flex;gap:10px;align-items:center;font-size:15px;background:var(--paper);border-radius:14px;padding:10px 14px;max-width:26em;margin-bottom:22px}
+.tip i{font-style:normal;font:800 13px/1 "Baloo 2";background:var(--sun);border-radius:8px;padding:6px 7px 4px;flex:none}
+.dots{display:flex;gap:8px;flex-wrap:wrap}
+.dots button{width:12px;height:12px;border-radius:99px;border:0;background:#E3DCCF;padding:0;cursor:pointer;transition:width .3s,background .3s}
+.dots button.on{width:34px;background:var(--ink)}
+.next{margin-top:18px;background:none;border:0;font:700 16px/1 "Figtree";color:var(--ink);text-decoration:underline;text-underline-offset:4px;cursor:pointer;padding:6px 0}
+.deck{position:relative;height:min(760px,calc(100svh - 110px))}
+.pc{position:absolute;inset:0;background:var(--paper);border-radius:28px;box-shadow:0 30px 60px -24px rgba(37,48,71,.38);padding:20px 22px 16px;display:flex;flex-direction:column;will-change:transform;transform-origin:50% 100%}
+.pc .top{display:flex;justify-content:space-between;align-items:center;min-height:34px}
+.pc .tag{font:700 13px/1 "Figtree";padding:8px 12px;border-radius:999px}
+.pc .time{font:600 14px/1 "Figtree";color:var(--ink2)}
+.pc h3{font-size:clamp(30px,3.4vw,40px);margin:10px 0 2px}
+.pc .need{font-size:15px;color:var(--ink2)}
+.pc .area{position:relative;flex:1;margin:12px 0 10px;border-radius:20px;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none}
+.pc .how{font-size:15px;margin:0}
+.lvl{display:flex;gap:6px;margin-top:10px;padding-top:10px;border-top:1.5px dashed var(--line)}
+.lvl button{flex:1;font:700 14px/1 "Figtree";padding:10px 6px;border-radius:12px;border:1.5px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;transition:background .2s,border-color .2s,transform .15s}
+.lvl button:hover{transform:translateY(-1px)}
+.lvl button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.status{position:absolute;left:14px;top:12px;font:700 14px/1 "Figtree";background:rgba(255,255,255,.9);padding:8px 12px;border-radius:99px;z-index:7}
+.drag{position:absolute;cursor:grab;touch-action:none;transition:left .3s cubic-bezier(.3,1.4,.5,1),top .3s cubic-bezier(.3,1.4,.5,1),transform .2s,opacity .3s;z-index:3}
+.drag.held{cursor:grabbing;transition:none;transform:scale(1.1) rotate(-3deg);z-index:12;filter:drop-shadow(0 12px 10px rgba(37,48,71,.25))}
+.drag.on{cursor:default}
+.drag>svg{display:block;pointer-events:none}
+.area:not(.touched) .drag:not(.on)>svg{animation:idle 2.6s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes idle{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-6px) rotate(2.5deg)}}
+.fx{position:absolute}
+.hand{position:absolute;z-index:15;pointer-events:none;width:46px;height:46px;opacity:0}
+.hand svg{filter:drop-shadow(0 6px 6px rgba(37,48,71,.3))}
+.stamp{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none;z-index:20}
+.stamp span{font:800 30px/1 "Baloo 2";background:var(--green);color:#fff;padding:16px 26px 12px;border-radius:20px;transform:scale(0) rotate(-12deg);transition:transform .45s cubic-bezier(.3,1.7,.5,1);box-shadow:0 10px 0 #2A9E6C}
+.pc.done .stamp span{transform:scale(1) rotate(-6deg)}
+.again{position:absolute;right:16px;top:18px;z-index:21;font:700 13px/1 "Figtree";background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:8px 12px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+.pc.done .again{opacity:1;pointer-events:auto}
+.pc.done .time{visibility:hidden}
+.conf{position:absolute;width:10px;height:14px;border-radius:3px;z-index:19;pointer-events:none}
+.zone{height:14px;border-radius:8px;background:#E3C9BE}
+.zone::after{content:"Build here";position:absolute;top:20px;left:0;right:0;text-align:center;font:600 12px/1 "Figtree";color:var(--ink2)}
+.lava{left:0;right:0;background:repeating-linear-gradient(135deg,#FF8A66 0 18px,#FF7A52 18px 36px);opacity:.9}
+.lava::after{content:"Floor is lava!";position:absolute;right:12px;bottom:6px;font:700 12px/1 "Figtree";color:#fff}
+.pad{border-radius:14px;display:grid;place-items:center;font:700 12px/1 "Figtree";color:#fff}
+.spot{border:3px dashed rgba(37,48,71,.35);border-radius:16px;background:rgba(255,255,255,.35)}
+.outl{transition:transform .3s}
+.outl.got{transform:scale(1.08)}
+.outl svg{display:block}
 
-  /* promises */
-  .promises { display: grid; gap: 16px; }
-  @media (min-width: 760px) { .promises { grid-template-columns: repeat(3, 1fr); } }
-  .promise { background: #fff; border-radius: 22px; padding: 22px; display: flex; gap: 14px; align-items: flex-start; }
-  .promise .ic { flex: none; width: 52px; height: 52px; border-radius: 16px; display: grid; place-items: center; }
-  .promise p { color: var(--soft); margin: 4px 0 0; font-size: 1rem; }
+.how2{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center;padding:clamp(80px,10vw,130px) clamp(20px,5vw,72px)}
+.how2 h2{font-size:clamp(38px,4.6vw,60px);max-width:11em}
+.steps{margin:34px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{background:var(--paper);border-radius:22px;padding:20px 22px 20px 82px;counter-increment:s;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:22px;top:20px;font:800 22px/1 "Baloo 2";width:42px;height:42px;border-radius:50%;display:grid;place-items:center;color:#fff;padding-top:4px}
+.steps li:nth-child(1)::before{background:var(--coral)} .steps li:nth-child(2)::before{background:#E0A800} .steps li:nth-child(3)::before{background:var(--green)}
+.steps h3{font-size:24px;margin-bottom:4px}
+.steps p{margin:0;color:var(--ink2)}
+.board{background:var(--sky);border-radius:30px;padding:26px;position:relative;margin-bottom:40px}
+.board .bh{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}
+.board .bh b{font:800 26px/1 "Baloo 2"}
+.board .bh span{font:700 13px/1 "Figtree";background:#fff;border-radius:99px;padding:8px 12px}
+.days{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;perspective:900px}
+.day{background:#fff;border-radius:20px;padding:16px;min-height:128px;display:flex;flex-direction:column;justify-content:space-between;opacity:0;transform:rotateY(80deg) translateY(10px);transition:transform .6s cubic-bezier(.3,1.4,.5,1),opacity .3s}
+.day.in{opacity:1;transform:none}
+.day .d{font:700 13px/1 "Figtree";color:var(--ink2)}
+.day b{font:800 22px/1.05 "Baloo 2";margin:6px 0}
+.day .row2{display:flex;justify-content:space-between;align-items:center}
+.day .tg{font:700 12px/1 "Figtree";padding:6px 9px;border-radius:99px}
+.chk{width:34px;height:34px;border-radius:50%;border:2.5px solid var(--line);display:grid;place-items:center;transition:background .3s,border-color .3s}
+.chk svg{opacity:0;transform:scale(.3);transition:transform .35s cubic-bezier(.3,1.8,.5,1),opacity .2s}
+.day.ok .chk{background:var(--green);border-color:var(--green)}
+.day.ok .chk svg{opacity:1;transform:none}
+.prog{margin-top:18px;background:#fff;border-radius:16px;padding:14px 16px}
+.prog .bar{height:12px;border-radius:99px;background:#EEF2F7;overflow:hidden;margin-top:10px}
+.prog .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--coral),var(--sun),var(--green));transition:width .6s cubic-bezier(.3,1.2,.5,1)}
+.prog .pt{font:700 15px/1.2 "Figtree"}
+.replay{position:absolute;right:26px;bottom:-40px;background:none;border:0;font:700 15px/1 "Figtree";text-decoration:underline;text-underline-offset:4px;cursor:pointer;color:var(--ink)}
 
-  /* steps */
-  .steps { list-style: none; margin: 40px 0 0; padding: 0; display: grid; gap: 22px; counter-reset: st; }
-  @media (min-width: 800px) { .steps { grid-template-columns: repeat(3, 1fr); } }
-  .steps li { counter-increment: st; background: #fff; border-radius: 22px; padding: 26px; }
-  .steps li::before { content: counter(st); display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; background: var(--sky); font: 700 1.3rem "Baloo 2", sans-serif; margin-bottom: 14px; }
-  .steps p { color: var(--soft); margin: 6px 0 0; }
+.price{background:var(--sky);display:grid;grid-template-columns:1fr minmax(300px,420px);gap:40px;align-items:center;padding:clamp(80px,10vw,130px) clamp(20px,5vw,72px)}
+.price h2{font-size:clamp(38px,4.6vw,60px)}
+.tix{background:var(--paper);border-radius:30px;padding:32px;box-shadow:0 30px 60px -28px rgba(37,48,71,.35);transform:rotate(2deg);transition:transform .4s cubic-bezier(.3,1.5,.5,1)}
+.tix:hover{transform:rotate(0) scale(1.02)}
+.tix .was{text-decoration:line-through;color:var(--ink2);font:700 26px/1 "Baloo 2"}
+.tix .now{font:800 78px/1 "Baloo 2"}
+.tix ul{padding:0;margin:18px 0 24px;list-style:none}
+.tix li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid #F0EADF}
+.tix li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:7px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+.tix .note{font-size:14px;color:var(--ink2);margin:14px 0 0}
+.final{text-align:center;background:var(--ink);color:#fff;padding:clamp(80px,10vw,130px) 20px}
+.final h2{font-size:clamp(40px,5vw,64px)}
+.final p{color:#C9CEDD;max-width:32em;margin:18px auto 30px;font-size:19px}
+.faq{padding:clamp(70px,9vw,110px) clamp(20px,5vw,72px);max-width:900px;margin:0 auto}
+.faq h2{font-size:clamp(36px,4.4vw,56px);margin-bottom:24px}
+.faq details{background:var(--paper);border-radius:18px;margin-bottom:10px;padding:0 20px}
+.faq summary{cursor:pointer;font:700 18px/1.3 "Figtree";padding:18px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:800 24px/1 "Baloo 2";transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{margin:0 0 18px;color:var(--ink2)}
+footer a{color:var(--ink2)}
+footer{padding:30px clamp(20px,5vw,72px);font-size:14px;color:var(--ink2);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
-  /* quiz */
-  .quiz-band { background: var(--sky); }
-  .quiz { background: #fff; border-radius: 28px; padding: 30px 24px; max-width: 640px; margin: 34px auto 0; box-shadow: 0 14px 34px rgba(43,49,80,.12); }
-  .quiz .q { font: 600 1.35rem/1.25 "Baloo 2", sans-serif; margin-bottom: 18px; }
-  .quiz .progress { height: 10px; background: #EEF1F8; border-radius: 999px; overflow: hidden; margin-bottom: 22px; }
-  .quiz .progress span { display: block; height: 100%; width: 0; background: var(--berry); border-radius: 999px; transition: width .3s ease; }
-  .opts { display: grid; gap: 10px; }
-  .opt { text-align: left; font: 600 1.05rem "Figtree", sans-serif; padding: 15px 18px; border-radius: 16px; border: 2px solid #E3E6F0; background: #fff; color: var(--ink); cursor: pointer; }
-  .opt:hover { border-color: var(--berry); }
-  .result h3 { font-size: 1.9rem; margin: 6px 0 8px; }
-  .result .lvl { display: inline-block; padding: 6px 14px; border-radius: 999px; background: var(--butter); font-weight: 700; }
-  .result p { color: var(--soft); }
-  .note { font-size: .92rem; color: var(--soft); margin-top: 16px; }
-
-  /* family area */
-  .two { display: grid; gap: 40px; align-items: center; }
-  @media (min-width: 900px) { .two { grid-template-columns: 1fr 1fr; } }
-  .phone { background: var(--ink); border-radius: 38px; padding: 14px; max-width: 330px; margin: 0 auto; box-shadow: 0 20px 44px rgba(43,49,80,.25); }
-  .screen { background: var(--milk); border-radius: 28px; padding: 22px 18px; }
-  .screen .hi { font: 600 1.2rem "Baloo 2", sans-serif; margin-bottom: 14px; }
-  .kid { background: #fff; border-radius: 18px; padding: 14px; margin-bottom: 12px; }
-  .kid-top { display: flex; justify-content: space-between; font-weight: 700; margin-bottom: 8px; }
-  .bar { height: 10px; background: #EEF1F8; border-radius: 999px; overflow: hidden; }
-  .bar span { display: block; height: 100%; border-radius: 999px; }
-  .kid small { color: var(--soft); display: block; margin-top: 6px; }
-  .shared { font-size: .9rem; color: var(--soft); text-align: center; margin-top: 6px; }
-  .ticks { list-style: none; padding: 0; margin: 22px 0 0; }
-  .ticks li { position: relative; padding: 8px 0 8px 36px; }
-  .ticks li::before { content: ""; position: absolute; left: 0; top: 10px; width: 24px; height: 24px; border-radius: 50%; background: var(--sage) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='white' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat; }
-
-  /* price */
-  .price-card { background: #fff; border-radius: 30px; padding: 34px 26px; max-width: 560px; margin: 34px auto 0; text-align: center; box-shadow: 0 14px 34px rgba(43,49,80,.10); position: relative; }
-  .price-card .ribbon { display: inline-block; background: var(--blush); color: var(--berry-dark); font-weight: 700; border-radius: 999px; padding: 6px 14px; font-size: .95rem; }
-  .amount { font: 700 4rem/1 "Baloo 2", sans-serif; margin: 16px 0 4px; }
-  .amount s { font-size: 1.6rem; color: var(--soft); font-weight: 500; margin-right: 8px; }
-  .price-card ul { text-align: left; max-width: 360px; margin: 20px auto 26px; }
-  .price-card .small { color: var(--soft); font-size: .95rem; margin-top: 16px; }
-
-  /* honest section */
-  .honest { background: var(--butter); border-radius: 30px; padding: 40px 26px; }
-  .honest-grid { display: grid; gap: 18px; margin-top: 26px; }
-  @media (min-width: 800px) { .honest-grid { grid-template-columns: repeat(2, 1fr); } }
-  .honest-grid div { background: #fff; border-radius: 20px; padding: 20px; }
-  .honest-grid p { color: var(--soft); margin: 6px 0 0; font-size: 1rem; }
-
-  /* faq */
-  details { background: #fff; border-radius: 18px; padding: 18px 20px; margin-top: 12px; }
-  summary { cursor: pointer; font-weight: 700; font-size: 1.08rem; }
-  details p { color: var(--soft); margin: 10px 0 0; }
-
-  /* final cta */
-  .final { background: var(--ink); color: #fff; border-radius: 32px; padding: 48px 24px; text-align: center; }
-  .final h2 { color: #fff; }
-  .final p { color: #D9DCEC; max-width: 34em; margin: 14px auto 26px; }
-  .final .btn { box-shadow: 0 6px 0 #000; }
-
-  footer { padding-top: 40px; padding-bottom: 60px; font-size: .92rem; color: var(--soft); }
-  footer p { max-width: 70ch; }
-  .logo, header nav a { white-space: nowrap; }
-  @media (max-width: 420px) { .logo { font-size: 1.2rem; } .logo svg { width: 32px; height: 32px; } header nav a { font-size: .9rem; } }
-  .foot-brand { display: flex; align-items: center; gap: 10px; font: 700 1.2rem "Baloo 2", sans-serif; }
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr;padding-top:90px}
+  .fan{height:330px;order:-1}
+  .mini{width:200px;height:266px;margin:-133px 0 0 -100px;padding:14px}
+  .mini h3{font-size:22px}
+  .stage{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:70px 14px 12px;gap:10px;align-items:stretch}
+  .side h2{font-size:28px}
+  .side p{font-size:15px;margin:6px 0 8px}
+  .side .count{margin-bottom:6px}
+  .side .next,.tip{display:none}
+  .deck{height:auto}
+  .pc{padding:16px 16px 12px}
+  .pc h3{font-size:26px;margin-top:6px}
+  .pc .how{font-size:14px}
+  .lvl button{font-size:13px;padding:9px 4px}
+  .how2,.price{grid-template-columns:1fr}
+  header .btn{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .day{opacity:1;transform:none}
+}
 </style>
 </head>
 <body>
-
-<!-- reusable drawings -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <defs>
-    <symbol id="spoon" viewBox="0 0 40 100"><ellipse cx="20" cy="20" rx="14" ry="18" fill="#C9CEDD" stroke="#253047" stroke-width="3"/><rect x="16" y="36" width="8" height="58" rx="4" fill="#C9CEDD" stroke="#253047" stroke-width="3"/></symbol>
-    <symbol id="sock" viewBox="0 0 70 100"><path d="M18 6h28v52c0 6 3 9 9 13 9 6 9 22-6 24-9 1-15-3-24-10-6-5-7-10-7-18z" fill="#8EC5E8" stroke="#253047" stroke-width="3" stroke-linejoin="round"/><rect x="18" y="6" width="28" height="12" fill="#E8744A" stroke="#253047" stroke-width="3"/></symbol>
-    <symbol id="cup" viewBox="0 0 90 90"><path d="M12 22h52l-6 56H18z" fill="#F7C548" stroke="#253047" stroke-width="3" stroke-linejoin="round"/><path d="M64 32c14 0 14 26-3 26" fill="none" stroke="#253047" stroke-width="3"/></symbol>
-    <symbol id="pillow" viewBox="0 0 110 80"><rect x="6" y="14" width="98" height="56" rx="20" fill="#9ACB9F" stroke="#253047" stroke-width="3"/><path d="M30 42h50" stroke="#253047" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 9"/></symbol>
-    <symbol id="bag" viewBox="0 0 80 90"><path d="M14 30h52l-4 54H18z" fill="#F5C6A5" stroke="#253047" stroke-width="3" stroke-linejoin="round"/><path d="M28 30c0-18 24-18 24 0" fill="none" stroke="#253047" stroke-width="3"/><text x="40" y="66" text-anchor="middle" font-family="Baloo 2, sans-serif" font-size="22" fill="#253047">?</text></symbol>
-    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
-  </defs>
-</svg>
-
-<header class="wrap">
+<header>
   <a class="logo" href="#top" aria-label="Daily Play Cards home">
-    <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="dpcb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6EC6FF"/><stop offset="1" stop-color="#2F7BEA"/></linearGradient><radialGradient id="dpch" cx="0.3" cy="0.2" r="0.8"><stop offset="0" stop-color="#FFFFFF" stop-opacity="0.45"/><stop offset="0.6" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient></defs><rect x="12" y="10" width="76" height="82" rx="22" fill="url(#dpcb)"/><rect x="12" y="10" width="76" height="82" rx="22" fill="url(#dpch)"/><path d="M24 68a26 26 0 0 1 52 0" fill="none" stroke="#FF6B45" stroke-width="7" stroke-linecap="round"/><path d="M32 68a18 18 0 0 1 36 0" fill="none" stroke="#FFC21F" stroke-width="7" stroke-linecap="round"/><path d="M40 68a10 10 0 0 1 20 0" fill="none" stroke="#3CC58A" stroke-width="7" stroke-linecap="round"/></svg>
-    <span>Daily <span style="background:linear-gradient(90deg,#FF6B45,#FFC21F 45%,#3CC58A 75%,#3FA9F5);-webkit-background-clip:text;background-clip:text;color:transparent">Play</span> Cards</span>
+    <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6EC6FF"/><stop offset="1" stop-color="#2F7BEA"/></linearGradient><radialGradient id="lh" cx="0.3" cy="0.2" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect x="12" y="10" width="76" height="82" rx="22" fill="url(#lb)"/><rect x="12" y="10" width="76" height="82" rx="22" fill="url(#lh)"/><path d="M24 68a26 26 0 0 1 52 0" fill="none" stroke="#FF6B45" stroke-width="7" stroke-linecap="round"/><path d="M32 68a18 18 0 0 1 36 0" fill="none" stroke="#FFC21F" stroke-width="7" stroke-linecap="round"/><path d="M40 68a10 10 0 0 1 20 0" fill="none" stroke="#3CC58A" stroke-width="7" stroke-linecap="round"/></svg>
+    <span>Daily <span class="play">Play</span> Cards</span>
   </a>
-  <nav><a href="#free">Get 5 free cards</a></nav>
+  <a class="btn" href="#free">Get 5 free cards</a>
 </header>
 
 <main id="top">
-  <section class="wrap hero">
-    <div>
-      <h1>Fifteen minutes of play, planned for you.</h1>
-      <p class="sub">A daily screen-free play card for ages 3 to 5, made with things already in your kitchen and matched to your child's level.</p>
-      <a class="btn" href="#free">Get 5 free cards</a>
-      <p class="pay-once"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#9ACB9F"/><path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Pay once if you love it. No subscription, ever.</p>
-    </div>
+<section class="hero">
+  <div>
+    <h1>Fifteen minutes of play, planned for you.</h1>
+    <p>A screen-free play card for ages 3 to 5, made with spoons, socks and cups you already have. Scroll down and play six of them yourself.</p>
+    <a class="btn" href="#play">Play a card now</a>
+    <p class="small" style="color:var(--ink2)">5 cards free. Pay once if you love it. No subscription.</p>
+  </div>
+  <div class="fan" id="fan" aria-hidden="true">
+    <div class="mini" data-r="-14" data-x="-95" data-y="20"><span class="tag" style="background:#E2F5EC">Matching</span><h3>Laundry pairs</h3><div class="art" style="background:#E2F5EC" data-art="socks"></div></div>
+    <div class="mini" data-r="11" data-x="95" data-y="30"><span class="tag" style="background:#FDE6DA">Building</span><h3>Cup tower</h3><div class="art" style="background:#FDE6DA" data-art="cups"></div></div>
+    <div class="mini" data-r="-2" data-x="0" data-y="-10"><span class="tag" style="background:#FEF3D6">Counting</span><h3>Spoon line-up</h3><div class="art" style="background:#FEF3D6" data-art="spoons"></div></div>
+  </div>
+  <div class="scrollhint" aria-hidden="true">Scroll to play<svg width="18" height="18" viewBox="0 0 18 18"><path d="M4 7l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+</section>
 
-    <div>
-      <div class="stage">
-        <div class="blob" aria-hidden="true"></div>
-        <div class="sticker" aria-hidden="true">no prep,<br>no printing</div>
-        <article class="card" id="card" aria-live="polite">
-          <div class="card-top"><span class="tag" id="c-area">Counting</span><span class="mins"><svg width="18" height="18"><use href="#clock"/></svg>15 min</span></div>
-          <div class="card-art" id="c-art" aria-hidden="true"></div>
-          <h3 id="c-title">Spoon line-up</h3>
-          <div class="need" id="c-need">You need: 6 spoons from the drawer</div>
-          <ol id="c-steps"></ol>
-          <div class="tweak" id="c-tweak"></div>
-        </article>
-      </div>
-      <div class="deck-btn"><button class="btn ghost" id="next" type="button">Peek at another card</button></div>
-    </div>
-  </section>
+<section class="reel" aria-label="Example cards">
+  <h2>180 cards. A new one for every play day.</h2>
+  <p class="sub">Letters, numbers, shapes, moving and talking, all hidden inside games with things from around the house.</p>
+  <div class="row r1"><div class="track" id="r1"></div></div>
+  <div class="row r2"><div class="track" id="r2"></div></div>
+</section>
 
-  <section class="wrap" aria-label="Our promises">
-    <div class="promises">
-      <div class="promise"><div class="ic" style="background:#FFF4E2"><svg width="30" height="40"><use href="#spoon"/></svg></div><div><h3>Things you already have</h3><p>Spoons, socks, cushions and cups. No shopping list, no laminating.</p></div></div>
-      <div class="promise"><div class="ic" style="background:#EAF5EE"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v10H4z M9 20h6" fill="none" stroke="#253047" stroke-width="2.2" stroke-linecap="round"/><path d="M3 3l18 18" stroke="#E8744A" stroke-width="2.4" stroke-linecap="round"/></svg></div><div><h3>No screen for your child</h3><p>You glance at the card. Your child plays with real things.</p></div></div>
-      <div class="promise"><div class="ic" style="background:#FDE6DA"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21C6 16.8 3 13.8 3 10a4.5 4.5 0 0 1 9-1.5A4.5 4.5 0 0 1 21 10c0 3.8-3 6.8-9 11z" fill="#E8744A"/></svg></div><div><h3>One price, yours to keep</h3><p>No monthly fee, no renewals, no surprise charges.</p></div></div>
+<section class="stack" id="play" aria-label="Try six play cards">
+  <div class="stage">
+    <div class="side">
+      <div class="count" id="count">Card 1 of 6</div>
+      <div class="swap" id="swap"><h2 id="sideH"></h2><p id="sideP"></p></div>
+      <div class="tip"><i>Tip</i>Tap Easier or Harder on the card. Every card grows with your child.</div>
+      <div class="dots" id="dots"></div>
+      <button class="next" id="next" type="button">Next card</button>
     </div>
-  </section>
+    <div class="deck" id="deck"></div>
+  </div>
+</section>
 
-  <section class="wrap block center">
-    <h2>How it works</h2>
-    <ol class="steps" style="text-align:left">
+<section class="how2">
+  <div>
+    <h2>Four cards a week. Fifteen minutes each.</h2>
+    <ol class="steps">
       <li><h3>Answer a few questions</h3><p>A two-minute quiz finds the right starting level for each child.</p></li>
-      <li><h3>Open today's card</h3><p>On your phone or printed. Four cards a week, about 15 minutes each.</p></li>
+      <li><h3>Open today's card</h3><p>On your phone or printed. Grab what it needs from the kitchen or the laundry.</p></li>
       <li><h3>Play, then tap done</h3><p>Progress is saved in your family area. Miss a day? Pick up where you left off.</p></li>
     </ol>
-  </section>
-
-  <section class="quiz-band block">
-    <div class="wrap center">
-      <h2>Which level fits your child?</h2>
-      <p class="sub">Try a short version of the placement quiz. Nothing is saved or sent anywhere.</p>
-      <div class="quiz" id="quiz" style="text-align:left">
-        <div class="progress"><span id="qbar"></span></div>
-        <div id="qbox"></div>
-      </div>
+  </div>
+  <div class="board" id="board" aria-label="Example of a week in the family area">
+    <div class="bh"><b>Mia's week</b><span>Level 2 of 3</span></div>
+    <div class="days">
+      <div class="day"><span class="d">Monday</span><b>Spoon line-up</b><div class="row2"><span class="tg" style="background:#FEF3D6">Counting</span><span class="chk"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
+      <div class="day"><span class="d">Tuesday</span><b>Floor is lava</b><div class="row2"><span class="tg" style="background:#DDEFFF">Moving</span><span class="chk"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
+      <div class="day"><span class="d">Thursday</span><b>B or C?</b><div class="row2"><span class="tg" style="background:#E2F5EC">Letters</span><span class="chk"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
+      <div class="day"><span class="d">Saturday</span><b>Shape hunt</b><div class="row2"><span class="tg" style="background:#FDE6DA">Shapes</span><span class="chk"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div></div>
     </div>
-  </section>
+    <div class="prog"><div class="pt" id="pt">0 of 4 this week</div><div class="bar"><i id="pbar"></i></div></div>
+    <button class="replay" id="replay" type="button">Play the week again</button>
+  </div>
+</section>
 
-  <section class="wrap block">
-    <div class="two">
-      <div>
-        <h2>Your family area keeps track for you</h2>
-        <p class="sub" style="margin-top:14px">Every card you finish is ticked off, so you always know what's next.</p>
-        <ul class="ticks">
-          <li>A profile and level for each child</li>
-          <li>Siblings play the same card at their own level</li>
-          <li>Share progress with a partner or grandparent</li>
-          <li>See which areas you've covered: letters, numbers, shapes, moving, talking</li>
-        </ul>
-      </div>
-      <div class="phone" aria-label="Example of the family area">
-        <div class="screen">
-          <div class="hi">Hi, Sam's family</div>
-          <div class="kid"><div class="kid-top"><span>Mia, 4</span><span>Week 6</span></div><div class="bar"><span style="width:62%;background:var(--berry)"></span></div><small>Today: Laundry pairs</small></div>
-          <div class="kid"><div class="kid-top"><span>Leo, 3</span><span>Week 4</span></div><div class="bar"><span style="width:38%;background:var(--sage)"></span></div><small>Today: Cushion path</small></div>
-          <div class="shared">Shared with Grandma Ann</div>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="price">
+  <div>
+    <h2>One price for the whole family.</h2>
+    <p style="font-size:19px;color:var(--ink2);max-width:28em;margin-top:18px">All levels, every child in your home, a full year of cards. We're new and have no reviews yet, so start with the free cards and decide for yourself.</p>
+  </div>
+  <div class="tix">
+    <div style="font:700 14px/1 Figtree;color:var(--ink2);margin-bottom:10px">Founding families: first 300 only</div>
+    <span class="was">$49</span>
+    <div class="now">$39</div>
+    <div style="color:var(--ink2)">once, never again</div>
+    <ul>
+      <li>180 play cards across three levels, ages 3 to 5</li>
+      <li>Placement quiz and family area</li>
+      <li>Siblings included</li>
+      <li>30-day money-back guarantee</li>
+    </ul>
+    <a class="btn" href="#free" style="width:100%">Start with 5 free cards</a>
+    <p class="note">Full program opens in early 2027.</p>
+  </div>
+</section>
 
-  <section class="wrap block center" id="price">
-    <h2>One price for the whole family</h2>
-    <p class="sub">All levels, every child in your home, a full year of cards.</p>
-    <div class="price-card">
-      <span class="ribbon">Founding families: first 300 only</span>
-      <div class="amount"><s>$49</s>$39</div>
-      <div style="color:var(--soft)">once, never again</div>
-      <ul class="ticks">
-        <li>180 play cards across three levels, ages 3 to 5</li>
-        <li>Placement quiz and family area</li>
-        <li>Siblings included</li>
-        <li>30-day money-back guarantee</li>
-      </ul>
-      <a class="btn" href="#free">Start with 5 free cards</a>
-      <p class="small">Full program opens in early 2027. Free-card families hear first and get the founding price.</p>
-    </div>
-  </section>
+<section class="faq" aria-label="Questions parents ask">
+  <h2>Questions parents ask</h2>
+  <details><summary>Is this "school" for a three-year-old?</summary><p>No. It's guided play. Fifteen minutes of doing something fun together, with a little counting, a few sounds and lots of talking.</p></details>
+  <details><summary>My child already knows letters. Will it be too easy?</summary><p>The quiz places your child at the right level, and every card has an easier and a harder version.</p></details>
+  <details><summary>Does my child use a screen?</summary><p>No. You read the card on your phone or on paper; your child plays with real things.</p></details>
+  <details><summary>Do I need a printer?</summary><p>No. Everything works from your phone. Printing is optional.</p></details>
+  <details><summary>Is it religious?</summary><p>No. The cards are secular and fit any family.</p></details>
+  <details><summary>Is there a subscription?</summary><p>No. You pay once and keep everything.</p></details>
+  <details><summary>Will you sell my email?</summary><p>Never. We only email you about Daily Play Cards, and you can unsubscribe in one click.</p></details>
+</section>
 
-  <section class="wrap">
-    <div class="honest">
-      <h2 class="center">We're new, so here's the honest version</h2>
-      <div class="honest-grid">
-        <div><h3>No reviews yet</h3><p>We're launching now and won't show reviews we don't have. Try the free cards and tell us what you think.</p></div>
-        <div><h3>Who makes Daily Play Cards</h3><p>A small independent studio that loves simple play. We're not a school and don't promise test results. Every child learns at their own pace.</p></div>
-        <div><h3>Built on a public guide</h3><p>Cards cover the five learning areas in the U.S. Early Learning Outcomes Framework, a free public guide for ages 0 to 5. We're not affiliated with any government agency.</p></div>
-        <div><h3>A real person answers</h3><p>Email us anytime and a real person replies, usually within a day. If it isn't right for you, you get your money back.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="wrap block">
-    <h2 class="center">Questions parents ask</h2>
-    <div style="max-width:760px;margin:24px auto 0">
-      <details><summary>Is this "school" for a three-year-old?</summary><p>No. It's guided play. Fifteen minutes of doing something fun together, with a little counting, a few sounds and lots of talking.</p></details>
-      <details><summary>My child already knows letters. Will it be too easy?</summary><p>The quiz places your child at the right level, and every card has an easier and a harder version.</p></details>
-      <details><summary>Does my child use a screen?</summary><p>No. You read the card on your phone or on paper; your child plays with real things.</p></details>
-      <details><summary>Do I need a printer?</summary><p>No. Everything works from your phone. Printing is optional.</p></details>
-      <details><summary>Is it religious?</summary><p>No. The cards are secular and fit any family.</p></details>
-      <details><summary>Is there a subscription?</summary><p>No. You pay once and keep everything.</p></details>
-      <details><summary>Will you sell my email?</summary><p>Never. We only email you about Daily Play Cards, and you can unsubscribe in one click.</p></details>
-    </div>
-  </section>
-
-  <section class="wrap" id="free">
-    <div class="final">
-      <h2>Get 5 free cards</h2>
-      <p>Five real cards from the program, the easier and harder versions, and the placement quiz. Free, no card details needed.</p>
-      <a class="btn" href="https://buy.polar.sh/polar_cl_nxEOiWnHmuih2QTqlJoE3y2ZGdM8hg2B58BDX16Ezck" data-lead>Send me the free cards</a>
-    </div>
-  </section>
+<section class="final" id="free">
+  <h2>Get 5 free cards.</h2>
+  <p>Five real cards from the program, with easier and harder versions and the placement quiz. Free, no card details needed.</p>
+  <a class="btn" href="https://buy.polar.sh/polar_cl_nxEOiWnHmuih2QTqlJoE3y2ZGdM8hg2B58BDX16Ezck" data-lead>Send me the free cards</a>
+</section>
 </main>
-
-<footer class="wrap">
-  <p class="foot-brand"><svg viewBox="0 0 100 100" width="44" height="44" aria-hidden="true"><rect x="12" y="40" width="40" height="48" rx="8" fill="#8EC5E8" transform="rotate(-8 32 64)"/><circle cx="70" cy="68" r="19" fill="#F7C548"/><path d="M50 10 L72 46 H28 Z" fill="#F08A5D" stroke="#F08A5D" stroke-width="7" stroke-linejoin="round"/></svg><span>Daily Play Cards</span></p>
-  <p>Daily Play Cards is an at-home play program for families. It does not promise specific results; every child learns at their own pace.</p>
-  <p>Payments are handled by Polar, our merchant of record. Questions: hello@dailyplaycards.com</p>
-  <p><a href="/privacy.html">Privacy</a> &nbsp;&nbsp; <a href="/terms.html">Terms</a> &nbsp;&nbsp; <a href="/refund.html">Refund policy</a></p>
+<footer>
+  <span>Daily Play Cards is an at-home play program for families. It does not promise specific results; every child learns at their own pace.<br>Payments are handled by Polar, our merchant of record. Questions: hello@dailyplaycards.com</span>
+  <span><a href="/privacy.html">Privacy</a> &nbsp; <a href="/terms.html">Terms</a> &nbsp; <a href="/refund.html">Refund policy</a></span>
 </footer>
 
 <script>
-  const art = {
-    spoon: '<svg width="22" height="64"><use href="#spoon"/></svg>'.repeat(4),
-    bag: '<svg width="64" height="70"><use href="#bag"/></svg><svg width="56" height="56"><use href="#cup"/></svg><svg width="44" height="64"><use href="#sock"/></svg>',
-    pillow: '<svg width="86" height="62"><use href="#pillow"/></svg><svg width="86" height="62"><use href="#pillow"/></svg>',
-    sock: '<svg width="46" height="66"><use href="#sock"/></svg><svg width="46" height="66"><use href="#sock"/></svg><svg width="46" height="66"><use href="#sock"/></svg>',
-    cup: '<svg width="60" height="60"><use href="#cup"/></svg><svg width="60" height="60"><use href="#cup"/></svg><svg width="60" height="60"><use href="#cup"/></svg>'
-  };
-  const cards = [
-    { area: "Counting", art: "spoon", title: "Spoon line-up", need: "You need: 6 spoons from the drawer",
-      steps: ["Line the spoons up from smallest to biggest.", "Count them out loud, touching each one.", "Hide one while your child closes their eyes. Which one is missing?"],
-      tweak: "Easier: 3 spoons. Harder: 10 spoons and count backwards." },
-    { area: "Letters and sounds", art: "bag", title: "Mystery bag", need: "You need: a bag, a cup, a sock, a toy car",
-      steps: ["Put the three things in the bag.", "Your child pulls one out and names it.", "Say just the first sound together: c-c-cup. What else starts that way?"],
-      tweak: "Easier: two things. Harder: listen for the last sound." },
-    { area: "Moving and listening", art: "pillow", title: "Cushion path", need: "You need: sofa cushions and a towel",
-      steps: ["Lay the cushions in a path across the floor.", "Give one direction at a time: step over, crawl under, jump beside.", "Swap: your child gives you the directions."],
-      tweak: "Easier: show, then say. Harder: two directions at once." },
-    { area: "Sorting and matching", art: "sock", title: "Laundry pairs", need: "You need: 8 clean socks, mixed up",
-      steps: ["Tip the socks into a pile.", "Find the pairs and say what matches: colour, stripes, size.", "Count the pairs, then the socks. Why are there more socks?"],
-      tweak: "Easier: 3 pairs. Harder: add one sock with no partner." },
-    { area: "Shapes and thinking", art: "cup", title: "Cup tower", need: "You need: 6 plastic cups",
-      steps: ["Build a tower together: 3 cups, then 2, then 1.", "Count how many cups are in each row.", "Knock it down gently and build it upside down."],
-      tweak: "Easier: a 2-row tower. Harder: copy a tower you build first." }
-  ];
-  const $ = id => document.getElementById(id);
-  function show(c) {
-    $("c-area").textContent = c.area; $("c-art").innerHTML = art[c.art];
-    $("c-title").textContent = c.title; $("c-need").textContent = c.need;
-    $("c-steps").innerHTML = c.steps.map(s => "<li>" + s + "</li>").join("");
-    $("c-tweak").textContent = c.tweak;
-  }
-  let ci = 0; show(cards[0]);
-  $("next").addEventListener("click", () => {
-    ci = (ci + 1) % cards.length; const el = $("card");
-    el.classList.add("swap"); setTimeout(() => { show(cards[ci]); el.classList.remove("swap"); }, 200);
-  });
+(function(){
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const C={coral:'#FF6B45',sun:'#FFC21F',green:'#3CC58A',sky:'#3FA9F5',pink:'#FF8FB0',lilac:'#9C8CF0'};
+const strip=s=>s.replace(/<svg[^>]*>|<\/svg>/g,'');
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
 
-  /* short placement quiz (demo, nothing stored) */
-  const qs = [
-    { q: "How old is your child?", o: ["Just turned 3", "3 and a half", "4", "5"] },
-    { q: "When you point to a few letters, your child…", o: ["Isn't interested in letters yet", "Knows one or two, like the first letter of their name", "Names quite a few letters", "Knows most letters and some sounds"] },
-    { q: "Counting a handful of toys, your child…", o: ["Says numbers, not always in order", "Counts to 5 touching each one", "Counts 10 or more correctly", "Can tell which pile has more"] },
-    { q: "Following directions, your child can…", o: ["Do one simple step", "Do two steps in a row", "Do two or three steps", "Remember a short game's rules"] }
-  ];
-  const results = [
-    { lvl: "Level 1", name: "Little Explorer", txt: "Gentle cards about naming, sorting and moving. Lots of talking and big, easy wins." },
-    { lvl: "Level 2", name: "Curious Builder", txt: "Cards with first sounds, counting to ten and two-step games, with an easier version always ready." },
-    { lvl: "Level 3", name: "Ready Player", txt: "Cards with letter sounds, bigger numbers, patterns and rules, so play stays a little challenging." }
-  ];
-  let qi = 0, score = 0;
-  function renderQ() {
-    $("qbar").style.width = (qi / qs.length * 100) + "%";
-    if (qi >= qs.length) {
-      const r = results[score <= 3 ? 0 : score <= 7 ? 1 : 2];
-      $("qbox").innerHTML = '<div class="result"><span class="lvl">' + r.lvl + '</span><h3>' + r.name + '</h3><p>' + r.txt + '</p><a class="btn" href="#free">Get 5 free cards for this level</a><p class="note">The full quiz has a few more questions and places each child separately.</p></div>';
-      return;
-    }
-    const q = qs[qi];
-    $("qbox").innerHTML = '<div class="q">' + q.q + '</div><div class="opts">' + q.o.map((t, i) => '<button class="opt" type="button" data-v="' + i + '">' + t + '</button>').join("") + '</div>';
-    document.querySelectorAll(".opt").forEach(b => b.addEventListener("click", () => { score += +b.dataset.v; qi++; renderQ(); }));
-  }
-  renderQ();
+function spoonSVG(h){const w=Math.round(h*.32),bh=Math.round(h*.36);return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}"><ellipse cx="${w/2}" cy="${bh/2+1}" rx="${w/2-1}" ry="${bh/2}" fill="#C9D3E3"/><ellipse cx="${w/2-w*.12}" cy="${bh*.38}" rx="${w*.16}" ry="${bh*.2}" fill="#fff" opacity=".7"/><rect x="${w/2-w*.13}" y="${bh-2}" width="${w*.26}" height="${h-bh+1}" rx="${w*.13}" fill="#AEB9CC"/></svg>`;}
+function sockSVG(c,pat,s=1){let p='';
+  if(pat==='stripe')p=`<rect x="10" y="14" width="26" height="5" fill="#fff" opacity=".75"/><rect x="10" y="26" width="26" height="5" fill="#fff" opacity=".75"/>`;
+  if(pat==='dots')p=`<circle cx="18" cy="20" r="3" fill="#fff" opacity=".85"/><circle cx="29" cy="30" r="3" fill="#fff" opacity=".85"/><circle cx="18" cy="40" r="3" fill="#fff" opacity=".85"/>`;
+  if(pat==='heel')p=`<path d="M10 46q0 12 12 14l2-14z" fill="#fff" opacity=".55"/><path d="M44 54q8 2 10 8l-8 4z" fill="#fff" opacity=".55"/>`;
+  if(pat==='zig')p=`<path d="M10 22l5-5 5 5 5-5 5 5 5-5" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/>`;
+  return `<svg width="${62*s}" height="${78*s}" viewBox="0 0 62 78"><path d="M10 4h26v40c0 4 2 6 6 8l10 5c6 3 7 9 4 14-3 5-9 6-14 4L18 66c-6-3-8-8-8-14z" fill="${c}"/><rect x="8" y="2" width="30" height="8" rx="4" fill="${c}" style="filter:brightness(.9)"/>${p}</svg>`;}
+function cupSVG(c,s=1){return `<svg width="${70*s}" height="${62*s}" viewBox="0 0 70 62"><path d="M6 4h58l-8 54H14z" fill="${c}"/><rect x="3" y="1" width="64" height="8" rx="4" fill="${c}" style="filter:brightness(.88)"/><path d="M16 14l4 36" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".45"/></svg>`;}
+function cushionSVG(c,S){return `<svg width="${S}" height="${S}" viewBox="0 0 64 64"><rect x="3" y="3" width="58" height="58" rx="16" fill="${c}"/><path d="M14 32h36M32 14v36" stroke="#fff" stroke-width="3" opacity=".25" stroke-linecap="round"/><circle cx="32" cy="32" r="4.5" fill="#fff" opacity=".7"/></svg>`;}
+const buddySVG=`<svg width="44" height="50" viewBox="0 0 44 50"><ellipse cx="22" cy="46" rx="12" ry="3" fill="#253047" opacity=".15"/><rect x="13" y="36" width="7" height="10" rx="3.5" fill="#253047"/><rect x="24" y="36" width="7" height="10" rx="3.5" fill="#253047"/><circle cx="22" cy="22" r="18" fill="#FFC21F"/><circle cx="16" cy="19" r="2.6" fill="#253047"/><circle cx="28" cy="19" r="2.6" fill="#253047"/><path d="M15 27q7 6 14 0" fill="none" stroke="#253047" stroke-width="2.4" stroke-linecap="round"/><circle cx="11" cy="25" r="3" fill="#FF6B45" opacity=".4"/><circle cx="33" cy="25" r="3" fill="#FF6B45" opacity=".4"/></svg>`;
+const SHAPE={
+ circle:{name:'Plate',obj:`<svg width="72" height="72" viewBox="0 0 72 72"><circle cx="36" cy="36" r="31" fill="#fff" stroke="#D7DEE8" stroke-width="4"/><circle cx="36" cy="36" r="20" fill="none" stroke="#E8EDF3" stroke-width="3"/></svg>`,out:`<circle cx="36" cy="36" r="31"/>`},
+ square:{name:'Toast',obj:`<svg width="72" height="72" viewBox="0 0 72 72"><rect x="6" y="6" width="60" height="60" rx="12" fill="#D99A4E"/><rect x="13" y="13" width="46" height="46" rx="8" fill="#F6DDA6"/><circle cx="28" cy="30" r="2" fill="#E3B972"/><circle cx="44" cy="42" r="2" fill="#E3B972"/></svg>`,out:`<rect x="6" y="6" width="60" height="60" rx="12"/>`},
+ triangle:{name:'Sandwich',obj:`<svg width="72" height="72" viewBox="0 0 72 72"><path d="M8 64L36 8l28 56z" fill="#D99A4E" stroke="#D99A4E" stroke-width="6" stroke-linejoin="round"/><path d="M18 58L36 22l18 36z" fill="#F6DDA6"/><path d="M14 60h44" stroke="#3CC58A" stroke-width="4" stroke-linecap="round"/></svg>`,out:`<path d="M8 64L36 8l28 56z" stroke-linejoin="round"/>`},
+ rect:{name:'Book',obj:`<svg width="72" height="72" viewBox="0 0 72 72"><rect x="2" y="16" width="68" height="44" rx="6" fill="#3FA9F5"/><rect x="2" y="16" width="10" height="44" rx="4" fill="#2F7BEA"/><path d="M20 30h38M20 38h28" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/></svg>`,out:`<rect x="2" y="16" width="68" height="44" rx="6"/>`}
+};
+const ITEM={
+ ball:`<svg width="58" height="58" viewBox="0 0 58 58"><circle cx="29" cy="29" r="25" fill="#FF6B45"/><path d="M8 20q21 10 42 0M8 38q21-10 42 0" fill="none" stroke="#fff" stroke-width="4" opacity=".85"/></svg>`,
+ banana:`<svg width="58" height="58" viewBox="0 0 58 58"><path d="M10 12c2 26 22 38 42 28-4 8-16 14-28 10C12 46 4 30 6 12z" fill="#FFC21F" stroke="#E0A800" stroke-width="2.5" stroke-linejoin="round"/><path d="M6 12l4-4" stroke="#8B6B2E" stroke-width="4" stroke-linecap="round"/></svg>`,
+ book:`<svg width="58" height="58" viewBox="0 0 58 58"><rect x="6" y="10" width="46" height="38" rx="5" fill="#3FA9F5"/><rect x="6" y="10" width="8" height="38" rx="3" fill="#2F7BEA"/><path d="M20 22h24M20 30h18" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/></svg>`,
+ cup:cupSVG('#3CC58A',.8),
+ car:`<svg width="64" height="50" viewBox="0 0 64 50"><path d="M6 30l8-14h30l12 14h2a4 4 0 0 1 4 4v6H2v-6a4 4 0 0 1 4-4z" fill="#3CC58A"/><path d="M18 19h10v10H13zM32 19h10l8 10H32z" fill="#DDEFFF"/><circle cx="17" cy="40" r="7" fill="#253047"/><circle cx="47" cy="40" r="7" fill="#253047"/><circle cx="17" cy="40" r="2.5" fill="#fff"/><circle cx="47" cy="40" r="2.5" fill="#fff"/></svg>`,
+ carrot:`<svg width="58" height="58" viewBox="0 0 58 58"><path d="M16 22l26 0-13 32z" fill="#FF8A3D" stroke="#FF8A3D" stroke-width="4" stroke-linejoin="round"/><path d="M22 30h7M24 38h6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".6"/><path d="M29 20l-8-14M29 20l0-16M29 20l8-14" stroke="#3CC58A" stroke-width="4" stroke-linecap="round"/></svg>`,
+ sun:`<svg width="58" height="58" viewBox="0 0 58 58"><g stroke="#FFC21F" stroke-width="4" stroke-linecap="round"><path d="M29 3v8M29 47v8M3 29h8M47 29h8M10 10l6 6M42 42l6 6M48 10l-6 6M16 42l-6 6"/></g><circle cx="29" cy="29" r="14" fill="#FFC21F"/></svg>`,
+ sock:sockSVG('#9C8CF0','stripe',.72),
+ spoon:spoonSVG(62)
+};
+const LETTERS={B:['ball','banana','book'],C:['cup','car','carrot'],S:['sun','sock','spoon']};
+const TUBC={B:'#FF6B45',C:'#3CC58A',S:'#9C8CF0'};
 
-  /* Meta pixel Lead click (fires only if the pixel is installed) */
-  document.addEventListener("click", e => {
-    const a = e.target.closest("[data-lead]");
-    if (a && window.fbq) fbq("track", "Lead");
+document.querySelectorAll('[data-art]').forEach(el=>{
+  const a=el.dataset.art;
+  if(a==='spoons') el.innerHTML=`<svg viewBox="0 0 200 170" preserveAspectRatio="xMidYMax meet">${[50,62,74,86,98].map((h,i)=>`<g transform="translate(${24+i*34},${150-h})"><g class="a bob" style="animation-delay:${i*.15}s">${strip(spoonSVG(h))}</g></g>`).join('')}</svg>`;
+  if(a==='socks') el.innerHTML=`<svg viewBox="0 0 200 170">${[[20,40,C.coral,'stripe'],[72,52,C.coral,'stripe'],[124,38,C.green,'dots']].map(([x,y,c,p],i)=>`<g transform="translate(${x},${y})"><g class="a swing" style="animation-delay:${i*.4}s">${strip(sockSVG(c,p))}</g></g>`).join('')}<path d="M0 34h200" stroke="#253047" stroke-width="2" opacity=".2"/></svg>`;
+  if(a==='cups') el.innerHTML=`<svg viewBox="0 0 200 170">${[C.coral,C.sun,C.green,C.sky].map((c,i)=>`<g transform="translate(65,${116-i*30})"><g class="a stk" style="animation-delay:${i*.32}s">${strip(cupSVG(c))}</g></g>`).join('')}</svg>`;
+});
+const fan=document.getElementById('fan'), minis=[...fan.querySelectorAll('.mini')];
+let mx=0,my=0;const t0=performance.now();
+if(!RM) minis.forEach((m,i)=>m.animate([{translate:'0 520px',opacity:0},{translate:'0 0',opacity:1}],{duration:1000,delay:250+i*160,easing:'cubic-bezier(.2,1.25,.4,1)',fill:'backwards'}));
+(function fanFrame(t){const s=(t-t0)/1000;
+  minis.forEach((m,i)=>{const fl=RM?0:Math.sin(s*1.1+i*1.7)*6;
+    m.style.transform=`translate(${+m.dataset.x+mx*(10+i*6)}px,${+m.dataset.y+fl+my*(8+i*5)}px) rotate(${+m.dataset.r+mx*3}deg) rotateY(${mx*10}deg) rotateX(${-my*8}deg)`;});
+  requestAnimationFrame(fanFrame);})(t0);
+document.querySelector('.hero').addEventListener('pointermove',e=>{const r=fan.getBoundingClientRect();mx=(e.clientX-r.left)/r.width-.5;my=(e.clientY-r.top)/r.height-.5;});
+
+const REEL=[['Spoon line-up','Counting','#FEF3D6'],['Laundry pairs','Matching','#E2F5EC'],['Cup tower','Building','#FDE6DA'],['Floor is lava','Moving','#DDEFFF'],['Shape hunt','Shapes','#FEF3D6'],['B or C?','Letters','#E2F5EC'],['Kitchen band','Listening','#FDE6DA'],['Pillow mountain','Moving','#DDEFFF'],['Color treasure hunt','Colors','#FEF3D6'],['Sock puppet chat','Talking','#E2F5EC'],['Counting stairs','Counting','#FDE6DA'],['Animal walks','Moving','#DDEFFF'],['Big and small','Sorting','#FEF3D6'],['Rhyme time walk','Talking','#E2F5EC'],['Sticky-note letters','Letters','#FDE6DA'],['Mirror faces','Feelings','#DDEFFF'],['Float or sink','Science','#FEF3D6'],['Story stones','Talking','#E2F5EC']];
+const chip=([t,g,c])=>`<div class="chip"><span class="tag" style="background:${c}">${g}</span><b>${t}</b><small>15 min</small></div>`;
+const half=REEL.length/2|0;
+document.getElementById('r1').innerHTML=(REEL.slice(0,half).map(chip).join('')).repeat(2);
+document.getElementById('r2').innerHTML=(REEL.slice(half).map(chip).join('')).repeat(2);
+
+const CARDS=[
+ {g:'spoons',title:'Spoon line-up',tag:'Counting',bg:'#FEF3D6',how:'Line the spoons up from smallest to biggest. Count them out loud, touching each one.',need:['3 spoons from the drawer','5 spoons from the drawer','7 spoons, then count backwards'],side:['Line them up, smallest first.','Drag the spoons into order. Your child does the same with real spoons from the drawer.'],done:'Done!'},
+ {g:'socks',title:'Laundry pairs',tag:'Matching',bg:'#E2F5EC',how:'Mix the socks in a pile. Find two that match and put them in the basket together.',need:['2 pairs of socks','3 pairs of socks','4 pairs that look alike'],side:['Find the pairs.','Drop two matching socks together and they jump in the basket. Laundry becomes a matching game.'],done:'All paired!'},
+ {g:'cups',title:'Cup tower',tag:'Building',bg:'#FDE6DA',how:'Stack the cups into a tower. Say each color as you add it. How tall before it wobbles?',need:['3 plastic cups','4 plastic cups','6 plastic cups'],side:['Build a tower.','Drag each cup onto the spot. Count and name the colors together as it grows.'],done:'What a tower!'},
+ {g:'cushions',title:'Floor is lava',tag:'Moving',bg:'#DDEFFF',how:'Lay cushions across the floor to make a path from the rug to the couch. Then hop across.',need:['2 cushions','3 cushions','4 cushions, hop on one foot'],side:['The floor is lava.','Drag cushions into the gaps to build a path, then watch the jump across. Big muscles, big giggles.'],done:'Made it!'},
+ {g:'shapes',title:'Shape hunt',tag:'Shapes',bg:'#FEF3D6',how:'Find things around the kitchen and match each one to its shape. Name the shape together.',need:['a plate and a slice of toast','plate, toast and a sandwich','plate, toast, sandwich and a book'],side:['Shapes are everywhere.','Match the plate, the toast and the sandwich to their shapes. Then go find more at home.'],done:'Shape expert!'},
+ {g:'sounds',title:'B or C?',tag:'Letters',bg:'#E2F5EC',how:'Put each thing in the tub with its first sound. Say it slowly: b-b-ball, c-c-cup.',need:['2 things for each sound','3 things for each sound','3 sounds: B, C and S'],side:['Which sound starts it?','Drop each thing in the tub with its first sound. Say it out loud as you go.'],done:'Great listening!'}
+];
+const deck=document.getElementById('deck');
+deck.innerHTML=CARDS.map((c,i)=>`<article class="pc" data-i="${i}">
+ <div class="top"><span class="tag" style="background:${c.bg}">${c.tag}</span><span class="time">15 min</span></div>
+ <h3>${c.title}</h3><div class="need">You need: ${c.need[1]}</div>
+ <div class="area" style="background:${c.bg}"><div class="status"></div></div>
+ <p class="how">${c.how}</p>
+ <div class="lvl" role="group" aria-label="Level"><button type="button" data-l="0">Easier</button><button type="button" data-l="1" class="on">Just right</button><button type="button" data-l="2">Harder</button></div>
+ <div class="stamp"><span>${c.done}</span></div><button class="again" type="button">Play again</button></article>`).join('');
+const cards=[...deck.querySelectorAll('.pc')];
+
+function mk(area,html,label,cls='drag'){const d=document.createElement('div');d.className=cls;d.innerHTML=html;if(label){d.setAttribute('aria-label',label);d.setAttribute('role','img');}d.style.setProperty('--d',(Math.random()*1.2).toFixed(2)+'s');area.appendChild(d);return d;}
+function clear(area){area.querySelectorAll('.drag,.fx,.hand').forEach(e=>e.remove());}
+function setStatus(card,t){card.querySelector('.status').textContent=t;}
+function home(el){el.style.left=el.dataset.hx+'px';el.style.top=el.dataset.hy+'px';}
+function shake(el){if(!RM)el.animate([{translate:'0 0'},{translate:'-8px 0'},{translate:'8px 0'},{translate:'-4px 0'},{translate:'0 0'}],{duration:320});}
+function pop(el){if(!RM)el.animate([{scale:1},{scale:1.15},{scale:1}],{duration:300,easing:'ease-out'});}
+function center(el){return {x:el.offsetLeft+el.offsetWidth/2,y:el.offsetTop+el.offsetHeight/2};}
+function draggable(el,area,card,{onMove,onDrop,locked}){
+  el.addEventListener('pointerdown',e=>{
+    if(card.done||(locked&&locked()))return;
+    e.preventDefault();const demoing=(card.anims||[]).length>0;const R=el.getBoundingClientRect(),A=area.getBoundingClientRect();
+    stopDemo(card);card.touched=true;area.classList.add('touched');
+    el.setPointerCapture(e.pointerId);el.classList.add('held');
+    if(demoing){el.style.left=(R.left-A.left+(R.width-el.offsetWidth)/2)+'px';el.style.top=(R.top-A.top+(R.height-el.offsetHeight)/2)+'px';}
+    const sx=e.clientX,sy=e.clientY,l0=el.offsetLeft,t0=el.offsetTop;
+    const mv=ev=>{let l=l0+ev.clientX-sx,t=t0+ev.clientY-sy;l=clamp(l,-10,area.clientWidth-el.offsetWidth+10);t=clamp(t,-10,area.clientHeight-el.offsetHeight+10);el.style.left=l+'px';el.style.top=t+'px';onMove&&onMove(l,t);};
+    const up=()=>{el.classList.remove('held');el.removeEventListener('pointermove',mv);el.removeEventListener('pointerup',up);el.removeEventListener('pointercancel',up);onDrop&&onDrop();};
+    el.addEventListener('pointermove',mv);el.addEventListener('pointerup',up);el.addEventListener('pointercancel',up);
   });
+}
+function confetti(card){if(RM)return;const cs=[C.coral,C.sun,C.green,C.sky];
+  for(let i=0;i<40;i++){const d=document.createElement('div');d.className='conf';d.style.background=cs[i%4];d.style.left='50%';d.style.top='45%';card.appendChild(d);
+    const a=Math.random()*Math.PI*2,v=120+Math.random()*200;
+    d.animate([{transform:'translate(0,0) rotate(0)',opacity:1},{transform:`translate(${Math.cos(a)*v}px,${Math.sin(a)*v+160}px) rotate(${Math.random()*720}deg)`,opacity:0}],{duration:1100+Math.random()*600,easing:'cubic-bezier(.2,.7,.4,1)'}).onfinish=()=>d.remove();}}
+function finish(card){if(card.done)return;card.done=true;card.classList.add('done');confetti(card);stopDemo(card);}
+
+const GAMES={
+spoons(card,area){let n,H,order,els;
+  function geo(){const W=area.clientWidth,Hh=area.clientHeight,sw=Math.min(H[n-1]*.62+10,(W-30)/n);return{W,Hh,sw,x0:(W-sw*n)/2};}
+  const sorted=()=>order.every((v,i)=>v===i);
+  function layout(skip){const g=geo();order.forEach((k,i)=>{const el=els[k];if(el===skip)return;el.style.left=(g.x0+i*g.sw+(g.sw-el.offsetWidth)/2)+'px';el.style.top=(g.Hh-26-H[k])+'px';});}
+  return{setup(L){clear(area);n=[3,5,7][L];const sc=clamp((area.clientHeight-80)/125,.75,1.75);
+      H=Array.from({length:n},(_,i)=>Math.round((50+70*i/(n-1))*sc));
+      do{order=shuffle([...Array(n).keys()]);}while(sorted());
+      els=H.map((h,i)=>{const d=mk(area,spoonSVG(h),'Spoon '+(i+1));d.dataset.k=i;return d;});
+      els.forEach(el=>draggable(el,area,card,{onMove:l=>{const g=geo();const k=+el.dataset.k,slot=clamp(Math.floor((l+el.offsetWidth/2-g.x0)/g.sw),0,n-1),cur=order.indexOf(k);if(slot!==cur){order.splice(cur,1);order.splice(slot,0,k);layout(el);}},
+        onDrop:()=>{layout();if(sorted())setTimeout(()=>finish(card),300);}}));
+      layout();setStatus(card,'Smallest to biggest');},
+    layout:()=>layout(),
+    demo(){const k=order.findIndex((v,i)=>v!==i);if(k<0)return;const el=els[k],g=geo();return{el,dx:g.x0+k*g.sw+(g.sw-el.offsetWidth)/2-el.offsetLeft,dy:-12};}};
+},
+socks(card,area){const kinds=[[C.coral,'stripe'],[C.sky,'dots'],[C.green,'heel'],[C.lilac,'zig']];let socks,pairs,made,basket;
+  function layout(){const W=area.clientWidth,Hh=area.clientHeight,cnt=socks.length,cols=Math.ceil(cnt/2),cw=(W-20)/cols,rh=(Hh-150)/2;
+    basket.style.left=(W-108)+'px';basket.style.top=(Hh-76)+'px';
+    socks.forEach((s,i)=>{if(s.dataset.gone)return;const col=i%cols,row=i/cols|0;s.dataset.hx=10+col*cw+(cw-62)/2+(+s.dataset.j);s.dataset.hy=48+row*rh+(row?14:0);home(s);});}
+  function check(s){const a=center(s);
+    const m=socks.find(o=>o!==s&&!o.dataset.gone&&o.dataset.k===s.dataset.k&&Math.hypot(center(o).x-a.x,center(o).y-a.y)<62);
+    if(!m){const w=socks.find(o=>o!==s&&!o.dataset.gone&&Math.hypot(center(o).x-a.x,center(o).y-a.y)<55);if(w)shake(s);return;}
+    [s,m].forEach((x,j)=>{x.dataset.gone=1;x.classList.add('on');x.style.left=(basket.offsetLeft+8+j*18)+'px';x.style.top=(basket.offsetTop-40)+'px';setTimeout(()=>{x.style.opacity=0;x.style.transform='scale(.4)';pop(basket);},330);});
+    made++;setStatus(card,`${made} of ${pairs} pairs`);if(made===pairs)setTimeout(()=>finish(card),550);}
+  return{setup(L){clear(area);pairs=[2,3,4][L];made=0;
+      basket=mk(area,`<svg width="96" height="64" viewBox="0 0 92 62"><path d="M4 14h84l-8 44H12z" fill="#D9A066"/><path d="M4 14h84" stroke="#B57F45" stroke-width="6" stroke-linecap="round"/><path d="M20 22l4 30M36 22l2 30M56 22l-2 30M72 22l-4 30" stroke="#B57F45" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg>`,null,'fx');
+      socks=shuffle([...Array(pairs).keys(),...Array(pairs).keys()]).map(k=>{const d=mk(area,sockSVG(...kinds[k]),'Sock');d.dataset.k=k;d.dataset.j=(Math.random()*16-8)|0;d.firstChild.style.rotate=((Math.random()*30-15)|0)+'deg';return d;});
+      socks.forEach(s=>draggable(s,area,card,{locked:()=>s.dataset.gone,onDrop:()=>check(s)}));layout();setStatus(card,`0 of ${pairs} pairs`);},
+    layout,
+    demo(){const s=socks.find(x=>!x.dataset.gone);if(!s)return;const m=socks.find(o=>o!==s&&!o.dataset.gone&&o.dataset.k===s.dataset.k);return{el:s,dx:m.offsetLeft-s.offsetLeft+10,dy:m.offsetTop-s.offsetTop+6};}};
+},
+cups(card,area){const cols=[C.coral,C.sun,C.green,C.sky,C.pink,C.lilac];let n,s,cups,tower,zone;
+  function layout(){const W=area.clientWidth,Hh=area.clientHeight,cw=70*s,ch=62*s;
+    zone.style.width=(cw+40)+'px';zone.style.left=(W*.72-(cw+40)/2)+'px';zone.style.top=(Hh-48)+'px';
+    let j=0;cups.forEach(c=>{if(c.dataset.on)return;const col=j%2,row=j/2|0;c.dataset.hx=14+col*(cw+16)+(row%2?10:0);c.dataset.hy=48+row*(ch+14);home(c);j++;});
+    tower.forEach((c,i)=>{c.style.left=(zone.offsetLeft+20)+'px';c.style.top=(zone.offsetTop-ch+6-i*44*s)+'px';});}
+  function drop(c){const x=center(c).x,zx=zone.offsetLeft,zw=zone.offsetWidth;
+    if(x>zx-40&&x<zx+zw+40){c.dataset.on=1;c.classList.add('on');tower.push(c);layout();
+      setStatus(card,`${tower.length} cup${tower.length>1?'s':''} tall`);
+      if(!RM)tower.forEach((t,i)=>t.animate([{rotate:'0deg'},{rotate:(i%2?1.5:-1.5)+'deg'},{rotate:'0deg'}],{duration:420,delay:i*30}));
+      if(tower.length===n)setTimeout(()=>finish(card),450);}else home(c);}
+  return{setup(L){clear(area);n=[3,4,6][L];tower=[];s=Math.min(1,(area.clientHeight-120)/(62+(n-1)*44));
+      zone=mk(area,'',null,'fx zone');
+      cups=Array.from({length:n},(_,i)=>mk(area,cupSVG(cols[i],s),'Cup'));
+      cups.forEach(c=>draggable(c,area,card,{locked:()=>c.dataset.on,onDrop:()=>drop(c)}));layout();setStatus(card,'0 cups tall');},
+    layout,
+    demo(){const c=cups.find(x=>!x.dataset.on);if(!c)return;return{el:c,dx:zone.offsetLeft+20-c.offsetLeft,dy:zone.offsetTop-62*s+6-tower.length*44*s-c.offsetTop};}};
+},
+cushions(card,area){const cols=[C.coral,C.sky,C.green,C.lilac];let k,S=64,cush,spots,filled,lava,padA,padB,buddy;
+  function pts(){const W=area.clientWidth,Hh=area.clientHeight,ly=Hh*.42;const x0=74,x1=W-74;return{W,Hh,ly,list:Array.from({length:k},(_,i)=>({x:x0+(x1-x0)*(i+1)/(k+1),y:ly}))};}
+  function layout(){const p=pts();S=Math.min(64,(p.W-160)/k-8);
+    lava.style.top=(p.ly-S*.75)+'px';lava.style.height=(S*1.5)+'px';
+    [[padA,10],[padB,p.W-66]].forEach(([e,x])=>{e.style.left=x+'px';e.style.top=(p.ly-30)+'px';e.style.width='56px';e.style.height='60px';});
+    spots.forEach((sp,i)=>{const q=p.list[i];sp.style.left=(q.x-S/2)+'px';sp.style.top=(q.y-S/2)+'px';sp.style.width=S+'px';sp.style.height=S+'px';});
+    let j=0;cush.forEach(c=>{c.firstChild.setAttribute('width',S);c.firstChild.setAttribute('height',S);
+      if(c.dataset.on!==undefined){const q=p.list[+c.dataset.on];c.style.left=(q.x-S/2)+'px';c.style.top=(q.y-S/2)+'px';return;}
+      c.dataset.hx=20+j*(S+18);c.dataset.hy=p.Hh-S-20;home(c);j++;});
+    buddy.style.left='16px';buddy.style.top=(p.ly-58)+'px';}
+  function hop(){const p=pts(),bx=38,by=p.ly-33;const path=[{x:38,y:p.ly},...p.list,{x:p.W-38,y:p.ly}];const kf=[];
+    path.forEach((q,i)=>{kf.push({translate:`${q.x-bx}px ${q.y-by-25}px`});if(i<path.length-1){const r=path[i+1];kf.push({translate:`${(q.x+r.x)/2-bx}px ${q.y-by-25-60}px`});}});
+    if(RM){finish(card);return;}
+    buddy.animate(kf,{duration:430*(path.length-1),easing:'ease-in-out',fill:'forwards'}).onfinish=()=>finish(card);}
+  function drop(c){const a=center(c);let best=-1,bd=1e9;spots.forEach((sp,i)=>{if(filled[i])return;const d=Math.hypot(center(sp).x-a.x,center(sp).y-a.y);if(d<bd){bd=d;best=i;}});
+    if(best>=0&&bd<S*.9){filled[best]=1;c.dataset.on=best;c.classList.add('on');layout();pop(c);const f=filled.filter(Boolean).length;setStatus(card,`${f} of ${k} cushions`);if(f===k)setTimeout(hop,350);}else home(c);}
+  return{setup(L){clear(area);k=[2,3,4][L];filled=Array(k).fill(0);
+      lava=mk(area,'',null,'fx lava');
+      padA=mk(area,'Rug',null,'fx pad');padA.style.background=C.green;padB=mk(area,'Couch',null,'fx pad');padB.style.background='#E0A800';
+      spots=Array.from({length:k},()=>mk(area,'',null,'fx spot'));
+      cush=Array.from({length:k},(_,i)=>mk(area,cushionSVG(cols[i],64),'Cushion'));
+      buddy=mk(area,buddySVG,null,'fx');buddy.style.zIndex=9;
+      cush.forEach(c=>draggable(c,area,card,{locked:()=>c.dataset.on!==undefined,onDrop:()=>drop(c)}));layout();setStatus(card,`0 of ${k} cushions`);},
+    layout,
+    demo(){const c=cush.find(x=>x.dataset.on===undefined);const i=filled.indexOf(0);if(!c||i<0)return;const sp=spots[i];return{el:c,dx:sp.offsetLeft-c.offsetLeft,dy:sp.offsetTop-c.offsetTop};}};
+},
+shapes(card,area){const ORDER=['circle','square','triangle','rect'];let kinds,outs,objs,got;
+  function layout(){const W=area.clientWidth,Hh=area.clientHeight,n=kinds.length,cw=(W-20)/n;
+    outs.forEach((o,i)=>{o.style.left=(10+i*cw+(cw-72)/2)+'px';o.style.top=(Hh*.2)+'px';});
+    objs.forEach((o,i)=>{if(o.dataset.on){const t=outs[kinds.indexOf(o.dataset.k)];o.style.left=t.style.left;o.style.top=t.style.top;return;}o.dataset.hx=10+i*cw+(cw-72)/2;o.dataset.hy=Hh-100;home(o);});}
+  function drop(o){const a=center(o);let hit=null;outs.forEach(t=>{if(Math.hypot(center(t).x-a.x,center(t).y-a.y)<56)hit=t;});
+    if(hit&&hit.dataset.k===o.dataset.k&&!hit.dataset.full){hit.dataset.full=1;o.dataset.on=1;o.classList.add('on');hit.classList.add('got');layout();pop(o);got++;setStatus(card,`${got} of ${kinds.length} shapes`);if(got===kinds.length)setTimeout(()=>finish(card),400);}
+    else{if(hit)shake(o);home(o);}}
+  return{setup(L){clear(area);got=0;
+      outs=shuffle(ORDER.slice(0,[2,3,4][L])).map(k=>{const d=mk(area,`<svg width="72" height="72" viewBox="0 0 72 72" fill="rgba(255,255,255,.5)" stroke="#253047" stroke-opacity=".4" stroke-width="3" stroke-dasharray="7 6">${SHAPE[k].out}</svg>`,null,'fx outl');d.dataset.k=k;return d;});
+      kinds=outs.map(o=>o.dataset.k);
+      objs=shuffle(kinds).map(k=>{const d=mk(area,SHAPE[k].obj,SHAPE[k].name);d.dataset.k=k;return d;});
+      objs.forEach(o=>draggable(o,area,card,{locked:()=>o.dataset.on,onDrop:()=>drop(o)}));layout();setStatus(card,`0 of ${kinds.length} shapes`);},
+    layout,
+    demo(){const o=objs.find(x=>!x.dataset.on);if(!o)return;const t=outs[kinds.indexOf(o.dataset.k)];return{el:o,dx:t.offsetLeft-o.offsetLeft,dy:t.offsetTop-o.offsetTop};}};
+},
+sounds(card,area){let lets,items,tubs,got,total;
+  function layout(){const W=area.clientWidth,Hh=area.clientHeight,tw=Math.min(120,(W-20)/lets.length-12),gap=(W-tw*lets.length)/(lets.length+1);
+    tubs.forEach((t,i)=>{t.style.left=(gap+i*(tw+gap))+'px';t.style.top=(Hh-tw*.64-14)+'px';t.firstChild.setAttribute('width',tw);t.firstChild.setAttribute('height',tw*.64);});
+    const n=items.length,cols=Math.ceil(n/2),cw=(W-20)/cols,rh=Math.min(80,(Hh-tw*.64-80)/2);
+    items.forEach((o,i)=>{if(o.dataset.on)return;const col=i%cols,row=i/cols|0;o.dataset.hx=10+col*cw+(cw-o.offsetWidth)/2;o.dataset.hy=52+row*rh;home(o);});}
+  function drop(o){const a=center(o);const t=tubs.find(t=>a.x>t.offsetLeft-14&&a.x<t.offsetLeft+t.offsetWidth+14&&a.y>t.offsetTop-40&&a.y<t.offsetTop+t.offsetHeight+10);
+    if(t&&t.dataset.k===o.dataset.k){o.dataset.on=1;o.classList.add('on');o.style.left=(t.offsetLeft+t.offsetWidth/2-o.offsetWidth/2)+'px';o.style.top=(t.offsetTop-10)+'px';
+      setTimeout(()=>{o.style.opacity=0;o.style.transform='scale(.3)';pop(t);},300);got++;setStatus(card,`${got} of ${total} sorted`);if(got===total)setTimeout(()=>finish(card),600);}
+    else{if(t)shake(o);home(o);}}
+  return{setup(L){clear(area);lets=L===2?['B','C','S']:['B','C'];const per=L===1?3:2;got=0;
+      tubs=lets.map(l=>{const d=mk(area,`<svg viewBox="0 0 110 70" preserveAspectRatio="none"><path d="M6 14h98l-10 52H16z" fill="${TUBC[l]}"/><rect x="2" y="8" width="106" height="12" rx="6" fill="${TUBC[l]}" style="filter:brightness(.85)"/><text x="55" y="58" text-anchor="middle" font-family="Baloo 2,system-ui" font-weight="800" font-size="36" fill="#fff">${l}</text></svg>`,null,'fx tub');d.dataset.k=l;return d;});
+      items=shuffle(lets.flatMap(l=>LETTERS[l].slice(0,per).map(nm=>[l,nm]))).map(([l,nm])=>{const d=mk(area,ITEM[nm],nm);d.dataset.k=l;return d;});
+      total=items.length;items.forEach(o=>draggable(o,area,card,{locked:()=>o.dataset.on,onDrop:()=>drop(o)}));layout();setStatus(card,`0 of ${total} sorted`);},
+    layout,
+    demo(){const o=items.find(x=>!x.dataset.on);if(!o)return;const t=tubs.find(t=>t.dataset.k===o.dataset.k);return{el:o,dx:t.offsetLeft+t.offsetWidth/2-o.offsetWidth/2-o.offsetLeft,dy:t.offsetTop-24-o.offsetTop};}};
+}};
+
+cards.forEach((card,i)=>{const cfg=CARDS[i],area=card.querySelector('.area');card.level=1;card.game=GAMES[cfg.g](card,area);
+  card.querySelectorAll('.lvl button').forEach(b=>b.onclick=()=>{card.level=+b.dataset.l;card.querySelectorAll('.lvl button').forEach(x=>x.classList.toggle('on',x===b));
+    card.querySelector('.need').textContent='You need: '+cfg.need[card.level];restart(card);});
+  card.querySelector('.again').onclick=()=>restart(card);});
+function restart(card){stopDemo(card);card.done=false;card.classList.remove('done');card.game.setup(card.level);dropIn(card);}
+function dropIn(card){if(RM)return;[...card.querySelectorAll('.area>.drag>svg,.area>.fx')].forEach((e,i)=>e.animate([{transform:'translateY(-36px) scale(.5)',opacity:0},{transform:'none',opacity:1}],{duration:560,delay:i*55,easing:'cubic-bezier(.3,1.5,.5,1)',fill:'backwards'}));}
+const handSVG=`<svg width="46" height="46" viewBox="0 0 46 46"><circle cx="23" cy="23" r="21" fill="#fff"/><path d="M17 22V12a3 3 0 0 1 6 0v8m0-2a3 3 0 0 1 6 0v3m0-1a3 3 0 0 1 5 2v6a10 10 0 0 1-10 10h-1.5a9.5 9.5 0 0 1-7.6-3.8L11 30a3 3 0 0 1 4.6-3.8L17 28" fill="#FFE3C9" stroke="#253047" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+function stopDemo(card){(card.anims||[]).forEach(a=>a.cancel());card.anims=[];card.querySelectorAll('.hand').forEach(h=>h.remove());}
+function runDemo(card){if(RM||card.touched||card.done)return;const d=card.game.demo();if(!d)return;stopDemo(card);
+  const area=card.querySelector('.area'),{el,dx,dy}=d;const h=document.createElement('div');h.className='hand';h.innerHTML=handSVG;area.appendChild(h);
+  const c=center(el);h.style.left=(c.x-10)+'px';h.style.top=(c.y-6)+'px';
+  const mv=`${dx*.9}px ${dy*.9}px`;
+  card.anims=[
+    h.animate([{opacity:0,translate:'14px 24px',scale:1,offset:0},{opacity:1,translate:'0 0',scale:1,offset:.18},{opacity:1,translate:'0 0',scale:.86,offset:.26},{opacity:1,translate:mv,scale:.86,offset:.62},{opacity:1,translate:mv,scale:1,offset:.7},{opacity:1,translate:'0 0',scale:1,offset:.9},{opacity:0,translate:'0 0',scale:1,offset:1}],{duration:2600,easing:'ease-in-out'}),
+    el.animate([{translate:'0 0',scale:1,offset:0},{translate:'0 0',scale:1,offset:.26},{translate:'0 -6px',scale:1.08,offset:.32},{translate:mv,scale:1.08,offset:.62},{translate:mv,scale:1,offset:.7},{translate:'0 0',scale:1,offset:.9},{translate:'0 0',scale:1,offset:1}],{duration:2600,easing:'ease-in-out'})];
+  card.anims[0].onfinish=()=>{h.remove();card.anims=[];};}
+
+const stack=document.querySelector('.stack'),n=cards.length;stack.style.height=`calc(100svh + ${n*80}svh)`;
+const dots=document.getElementById('dots'),sideH=document.getElementById('sideH'),sideP=document.getElementById('sideP'),count=document.getElementById('count'),swap=document.getElementById('swap'),nextB=document.getElementById('next');
+cards.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',`Card ${i+1}: ${CARDS[i].title}`);b.onclick=()=>go(i);dots.appendChild(b);});
+function range(){return{top:stack.offsetTop,total:stack.offsetHeight-innerHeight};}
+function go(i){const{top,total}=range();scrollTo({top:top+total*(i/(n-1))+2,behavior:RM?'auto':'smooth'});}
+nextB.onclick=()=>go(Math.min(n-1,cur+1));
+let cur=-1,active=-1,timers=[];
+function activate(i){timers.forEach(clearTimeout);timers=[];cards.forEach(c=>{if(c!==cards[i])stopDemo(c);});if(i<0)return;const c=cards[i];
+  if(!c.entered){c.entered=true;dropIn(c);}const loop=()=>{runDemo(c);timers.push(setTimeout(loop,6500));};timers.push(setTimeout(loop,1000));}
+function frame(){const{top,total}=range();const prog=clamp((scrollY-top)/total,0,1);
+  const raw=prog*(n-1),k=Math.min(n-1,Math.floor(raw)),f=raw-k,e=f<.5?0:(f-.5)/.5,pp=k+e*e*(3-2*e);
+  cards.forEach((c,i)=>{const d=i-pp;
+    if(d<0){c.style.transform=`translateY(${d*125}%) rotate(${d*-10}deg)`;c.style.opacity=Math.max(0,1+d*1.4);}
+    else{const dd=Math.min(d,2);c.style.transform=`translateY(${dd*24}px) scale(${1-dd*.05}) rotate(${(i%2?1:-1)*dd*2.2}deg)`;c.style.opacity=d>2.6?0:1;}
+    c.style.zIndex=n-i;const on=Math.abs(d)<.5;c.style.pointerEvents=on?'auto':'none';if(c.inert===on)c.inert=!on;});
+  const now=Math.round(pp);
+  if(now!==cur){cur=now;count.textContent=`Card ${cur+1} of ${n}`;[...dots.children].forEach((b,i)=>b.classList.toggle('on',i===cur));
+    swap.classList.add('out');const cc=cur;setTimeout(()=>{sideH.textContent=CARDS[cc].side[0];sideP.textContent=CARDS[cc].side[1];swap.classList.remove('out');},200);
+    nextB.style.visibility=cur===n-1?'hidden':'visible';}
+  const inView=scrollY>top-innerHeight*.35&&scrollY<top+total+innerHeight*.3;const want=inView?cur:-1;
+  if(want!==active){active=want;activate(active);}
+  requestAnimationFrame(frame);}
+cards.forEach(c=>c.game.setup(c.level));requestAnimationFrame(frame);
+if(window.ResizeObserver){const ro=new ResizeObserver(es=>es.forEach(e=>{const c=e.target.closest('.pc');if(c&&c.game)c.game.layout();}));cards.forEach(c=>ro.observe(c.querySelector('.area')));}
+else{let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>cards.forEach(c=>c.game.layout()),120);});}
+if(document.fonts)document.fonts.ready.then(()=>cards.forEach(c=>c.game.layout()));
+
+const board=document.getElementById('board'),days=[...board.querySelectorAll('.day')],pt=document.getElementById('pt'),pbar=document.getElementById('pbar');let wt=[];
+function playWeek(){wt.forEach(clearTimeout);wt=[];days.forEach(d=>d.classList.remove('in','ok'));pbar.style.width='0';pt.textContent='0 of 4 this week';
+  if(RM){days.forEach(d=>d.classList.add('in','ok'));pbar.style.width='100%';pt.textContent='All 4 done this week. New cards on Monday.';return;}
+  days.forEach((d,i)=>{wt.push(setTimeout(()=>d.classList.add('in'),200+i*900));wt.push(setTimeout(()=>{d.classList.add('ok');pbar.style.width=((i+1)*25)+'%';pt.textContent=i===3?'All 4 done this week. New cards on Monday.':`${i+1} of 4 this week`;},700+i*900));});}
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!board.played){board.played=1;playWeek();}}),{threshold:.4}).observe(board);
+document.getElementById('replay').onclick=playWeek;
+const hdr=document.querySelector('header');const onS=()=>hdr.classList.toggle('scrolled',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
+document.addEventListener('click',e=>{const a=e.target.closest('[data-lead]');if(a&&window.fbq)fbq('track','Lead');});
+})();
 </script>
 </body>
 </html>
