@@ -56,17 +56,13 @@ form{margin:18px 0 0;max-width:440px}
 label{display:block;font-weight:700;margin-bottom:6px}
 input[type=email]{width:100%;font:inherit;padding:15px 18px;border:2px solid var(--ink);border-radius:16px;background:#fff;color:var(--ink)}
 .err{color:#9B2C2C;font-weight:700;margin:10px 0 0}
-.cards{display:flex;justify-content:center;margin:28px 0 -46px}
-.cards img{width:min(38vw,250px);height:auto;border-radius:16px;box-shadow:0 10px 26px rgba(37,48,71,.18)}
-.cards img:nth-child(1){transform:rotate(-5deg)}
-.cards img:nth-child(2){transform:translateY(-10px);z-index:1;margin:0 -34px}
-.cards img:nth-child(3){transform:rotate(5deg)}
+.fam{display:block;width:100%;max-width:470px;height:auto;margin:18px auto 0}
 .one{display:grid;gap:22px;align-items:center}
 .one img{width:100%;max-width:400px;height:auto;border-radius:18px;box-shadow:0 10px 26px rgba(37,48,71,.14);justify-self:center}
 .list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 .list li{background:#fff;border-radius:18px;padding:14px 18px}
 .list b{display:block;font:800 1.15rem "Baloo 2",sans-serif}
-@media(min-width:860px){.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;padding:46px 44px 0;align-items:end}.hero>div:first-child{padding-bottom:46px}.cards{margin:0 0 -34px;align-self:end}.cards img{width:236px;flex:none}.cards img:nth-child(2){margin:0 -138px}.list{grid-template-columns:1fr 1fr}.one{grid-template-columns:400px 1fr;gap:44px}}
+@media(min-width:860px){.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:28px;padding:40px 34px 0 44px;align-items:center}.hero>div:first-child{padding-bottom:40px}.fam{max-width:none;margin:0;align-self:end}.list{grid-template-columns:1fr 1fr}.one{grid-template-columns:400px 1fr;gap:44px}}
 </style>
 </head>
 <body>
@@ -82,6 +78,7 @@ input[type=email]{width:100%;font:inherit;padding:15px 18px;border:2px solid var
       (function(){var q=new URLSearchParams(location.search),v=q.get('v'),T={
         plan:['It\u2019s 4:47 PM. Here\u2019s what to play.','Five 15-minute games for ages 3 to 5, already planned. Spoons, socks and cups you already have. Nothing to print, nothing to prep.'],
         memory:['5 more games like that one. Free.','For ages 3 to 5, about 15 minutes each, with things you already have at home. Nothing to print, nothing to prep.'],
+        box:['The best toys are already in your house.','Five 15-minute games for ages 3 to 5, made with spoons, socks and cups. Nothing to print, nothing to prep.'],
         newyear:['Less screen time, starting with 15 minutes.','Five ready-to-play games for ages 3 to 5, made with spoons, socks and cups you already have. Nothing to print, nothing to prep.']};
         if(v&&T.hasOwnProperty(v)){document.getElementById('h').textContent=T[v][0];document.getElementById('s').textContent=T[v][1]}})();
       </script>
@@ -95,7 +92,7 @@ input[type=email]{width:100%;font:inherit;padding:15px 18px;border:2px solid var
       </form>
       <p class="fine">For parents and other adults. We'll email you the cards and a few emails about the program. Unsubscribe any time.</p>
     </div>
-    <div class="cards"><img src="spoons.webp" width="642" height="909" alt="Spoon line-up card: a counting game with 6 spoons"><img src="socks.webp" width="642" height="909" alt="Laundry pairs card: a matching game with 8 socks"><img src="bag.webp" width="642" height="909" alt="Mystery bag card: a first-sounds game with a bag and 3 things"></div>
+    <img class="fam" src="family.webp" width="1000" height="864" fetchpriority="high" alt="A wooden toy mom and two children in front of three play cards, with spoons and cups">
   </section>
 
   <h2>Here's one of the five. Play it tonight.</h2>
