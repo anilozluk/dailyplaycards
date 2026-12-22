@@ -7,9 +7,15 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Cdefs%3E%3ClinearGradient id=%22dpcb%22 x1=%220%22 y1=%220%22 x2=%220%22 y2=%221%22%3E%3Cstop offset=%220%22 stop-color=%22%236EC6FF%22/%3E%3Cstop offset=%221%22 stop-color=%22%232F7BEA%22/%3E%3C/linearGradient%3E%3CradialGradient id=%22dpch%22 cx=%220.3%22 cy=%220.2%22 r=%220.8%22%3E%3Cstop offset=%220%22 stop-color=%22%23FFFFFF%22 stop-opacity=%220.45%22/%3E%3Cstop offset=%220.6%22 stop-color=%22%23FFFFFF%22 stop-opacity=%220%22/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect x=%2212%22 y=%2210%22 width=%2276%22 height=%2282%22 rx=%2222%22 fill=%22url%28%23dpcb%29%22/%3E%3Crect x=%2212%22 y=%2210%22 width=%2276%22 height=%2282%22 rx=%2222%22 fill=%22url%28%23dpch%29%22/%3E%3Cpath d=%22M24 68a26 26 0 0 1 52 0%22 fill=%22none%22 stroke=%22%23FF6B45%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M32 68a18 18 0 0 1 36 0%22 fill=%22none%22 stroke=%22%23FFC21F%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3Cpath d=%22M40 68a10 10 0 0 1 20 0%22 fill=%22none%22 stroke=%22%233CC58A%22 stroke-width=%227%22 stroke-linecap=%22round%22/%3E%3C/svg%3E">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="A daily play card for ages 3 to 5, made with things already in your kitchen and matched to your child's level. Pay once, no subscription.">
+<link rel="canonical" href="https://dailyplaycards.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dailyplaycards.com/">
 <meta property="og:title" content="Daily Play Cards: 15 minutes of screen-free play, planned for you">
 <meta property="og:description" content="Screen-free play cards for ages 3 to 5. Try five free.">
-<meta property="og:image" content="https://dailyplaycards.com/logo-square.png">
+<meta property="og:image" content="https://dailyplaycards.com/og-home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Figtree:wght@400;600;700&display=swap" rel="stylesheet">
@@ -74,6 +80,8 @@ header .btn{padding:12px 18px 10px;font-size:15px;box-shadow:0 3px 0 #D99A00}
 .reel{padding:70px 0 80px;background:var(--cream);overflow:hidden}
 .reel h2{font-size:clamp(34px,4vw,54px);padding:0 clamp(20px,5vw,72px);max-width:14em}
 .reel p.sub{padding:0 clamp(20px,5vw,72px);color:var(--ink2);font-size:19px;margin:14px 0 34px;max-width:32em}
+.reel .all{padding:0 clamp(20px,5vw,72px);margin:26px 0 0;font-weight:700;font-size:18px}
+.reel .all a,.real a{text-underline-offset:4px}
 .row{overflow:hidden;padding:10px 0}
 .track{display:flex;gap:16px;width:max-content;animation:marq 60s linear infinite}
 .row.r2 .track{animation-direction:reverse;animation-duration:70s}
@@ -138,6 +146,12 @@ header .btn{padding:12px 18px 10px;font-size:15px;box-shadow:0 3px 0 #D99A00}
 .outl.got{transform:scale(1.08)}
 .outl svg{display:block}
 
+.real{display:grid;grid-template-columns:minmax(0,430px) 1fr;gap:clamp(28px,6vw,90px);align-items:center;padding:clamp(60px,8vw,110px) clamp(20px,5vw,72px) 0;max-width:1180px;margin:0 auto}
+.real img{width:100%;height:auto;border-radius:24px;box-shadow:0 30px 60px -28px rgba(37,48,71,.38)}
+.real h2{font-size:clamp(36px,4.4vw,56px)}
+.real p{font-size:19px;color:var(--ink2);max-width:28em;margin:16px 0 14px}
+.real ul{margin:0 0 26px;padding-left:22px}
+.real li{margin:8px 0}
 .how2{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(30px,5vw,80px);align-items:center;padding:clamp(80px,10vw,130px) clamp(20px,5vw,72px)}
 .how2 h2{font-size:clamp(38px,4.6vw,60px);max-width:11em}
 .steps{margin:34px 0 0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
@@ -171,7 +185,6 @@ header .btn{padding:12px 18px 10px;font-size:15px;box-shadow:0 3px 0 #D99A00}
 .price h2{font-size:clamp(38px,4.6vw,60px)}
 .tix{background:var(--paper);border-radius:30px;padding:32px;box-shadow:0 30px 60px -28px rgba(37,48,71,.35);transform:rotate(2deg);transition:transform .4s cubic-bezier(.3,1.5,.5,1)}
 .tix:hover{transform:rotate(0) scale(1.02)}
-.tix .was{text-decoration:line-through;color:var(--ink2);font:700 26px/1 "Baloo 2"}
 .tix .now{font:800 78px/1 "Baloo 2"}
 .tix ul{padding:0;margin:18px 0 24px;list-style:none}
 .tix li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid #F0EADF}
@@ -207,7 +220,12 @@ footer{padding:30px clamp(20px,5vw,72px);font-size:14px;color:var(--ink2);displa
   .pc .how{font-size:14px}
   .lvl button{font-size:13px;padding:9px 4px}
   .how2,.price{grid-template-columns:1fr}
-  header .btn{display:none}
+  header{padding:12px 14px}
+  .logo{font-size:19px;gap:8px}
+  .logo svg{width:32px;height:32px}
+  header .btn{padding:11px 14px 9px;font-size:14px;white-space:nowrap}
+  header:not(.scrolled) .btn{visibility:hidden}
+  .real{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
@@ -222,7 +240,7 @@ footer{padding:30px clamp(20px,5vw,72px);font-size:14px;color:var(--ink2);displa
     <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="lb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6EC6FF"/><stop offset="1" stop-color="#2F7BEA"/></linearGradient><radialGradient id="lh" cx="0.3" cy="0.2" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient></defs><rect x="12" y="10" width="76" height="82" rx="22" fill="url(#lb)"/><rect x="12" y="10" width="76" height="82" rx="22" fill="url(#lh)"/><path d="M24 68a26 26 0 0 1 52 0" fill="none" stroke="#FF6B45" stroke-width="7" stroke-linecap="round"/><path d="M32 68a18 18 0 0 1 36 0" fill="none" stroke="#FFC21F" stroke-width="7" stroke-linecap="round"/><path d="M40 68a10 10 0 0 1 20 0" fill="none" stroke="#3CC58A" stroke-width="7" stroke-linecap="round"/></svg>
     <span>Daily <span class="play">Play</span> Cards</span>
   </a>
-  <a class="btn" href="#free">Get 5 free cards</a>
+  <a class="btn" href="/free/">Get 5 free cards</a>
 </header>
 
 <main id="top">
@@ -230,8 +248,8 @@ footer{padding:30px clamp(20px,5vw,72px);font-size:14px;color:var(--ink2);displa
   <div>
     <h1>Fifteen minutes of play, planned for you.</h1>
     <p>A screen-free play card for ages 3 to 5, made with spoons, socks and cups you already have. Scroll down and play six of them yourself.</p>
-    <a class="btn" href="#play">Play a card now</a>
-    <p class="small" style="color:var(--ink2)">5 cards free. The full program is $19 once. No subscription.</p>
+    <a class="btn" href="/free/">Get 5 free cards</a>
+    <p class="small" style="color:var(--ink2)">Free PDF, nothing to print. The full program is 180 cards for $19, one payment.</p>
   </div>
   <div class="fan" id="fan" aria-hidden="true">
     <div class="mini" data-r="-14" data-x="-95" data-y="20"><span class="tag" style="background:#E2F5EC">Matching</span><h3>Laundry pairs</h3><div class="art" style="background:#E2F5EC" data-art="socks"></div></div>
@@ -246,6 +264,7 @@ footer{padding:30px clamp(20px,5vw,72px);font-size:14px;color:var(--ink2);displa
   <p class="sub">Letters, numbers, shapes, moving and talking, all hidden inside games with things from around the house.</p>
   <div class="row r1"><div class="track" id="r1"></div></div>
   <div class="row r2"><div class="track" id="r2"></div></div>
+  <p class="all"><a href="/cards/">See all 180 cards by name</a></p>
 </section>
 
 <section class="stack" id="play" aria-label="Try six play cards">
@@ -258,6 +277,21 @@ footer{padding:30px clamp(20px,5vw,72px);font-size:14px;color:var(--ink2);displa
       <button class="next" id="next" type="button">Next card</button>
     </div>
     <div class="deck" id="deck"></div>
+  </div>
+</section>
+
+<section class="real">
+  <img src="/free/cushions.webp" width="642" height="909" loading="lazy" alt="Cushion path, a real card from the program: what you need, three steps, an easier and a harder version, two questions and a safety note">
+  <div>
+    <h2>This is a real card.</h2>
+    <p>You read it in a minute. Then the phone goes away and your child plays with real things.</p>
+    <ul>
+      <li>Three short steps, with things from around the house</li>
+      <li>An easier and a harder version on every card</li>
+      <li>Two questions to talk about while you play</li>
+      <li>A safety note when one is needed</li>
+    </ul>
+    <a class="btn" href="/free/">Get 5 cards like this, free</a>
   </div>
 </section>
 
@@ -283,30 +317,31 @@ footer{padding:30px clamp(20px,5vw,72px);font-size:14px;color:var(--ink2);displa
   </div>
 </section>
 
-<section class="price">
+<section class="price" id="price">
   <div>
     <h2>One price for the whole family.</h2>
-    <p style="font-size:19px;color:var(--ink2);max-width:28em;margin-top:18px">All levels, every child in your home, a full year of cards. We're new and have no reviews yet, so start with the free cards and decide for yourself.</p>
+    <p style="font-size:19px;color:var(--ink2);max-width:28em;margin-top:18px">All three levels, every child in your home, 4 cards a week for 45 weeks. We're new and have no reviews yet, so start with the free cards and decide for yourself.</p>
   </div>
   <div class="tix">
-    <div style="font:700 14px/1 Figtree;color:var(--ink2);margin-bottom:10px">Founding families: first 300 only</div>
-    <span class="was">$29</span>
+    <div style="font:700 14px/1 Figtree;color:var(--ink2);margin-bottom:10px">Founding family price</div>
     <div class="now">$19</div>
-    <div style="color:var(--ink2)">once, never again</div>
+    <div style="color:var(--ink2)">One payment, no subscription. It goes up to $29 after the first 300 families.</div>
     <ul>
       <li>180 play cards across three levels, ages 3 to 5</li>
       <li>Placement quiz and family area</li>
       <li>Siblings included</li>
       <li>30-day money-back guarantee</li>
     </ul>
-    <a class="btn" href="https://buy.polar.sh/polar_cl_BnfU4F8WkjzNwI8zrsZVOcIsBAiw9RyPiMRYE4AZw8d" data-buy style="width:100%">Get the full program</a>
-    <p class="note" style="text-align:center"><a href="#free" style="color:var(--ink);font-weight:700">Or try 5 free cards first</a></p>
+    <a class="btn" href="https://buy.polar.sh/polar_cl_BnfU4F8WkjzNwI8zrsZVOcIsBAiw9RyPiMRYE4AZw8d?theme=light" data-buy style="width:100%">Get the full program</a>
+    <p class="note" style="text-align:center"><a href="/free/" style="color:var(--ink);font-weight:700">Or try 5 free cards first</a></p>
     <p class="note">Instant access after checkout: printable PDFs and your family area.</p>
   </div>
 </section>
 
 <section class="faq" aria-label="Questions parents ask">
   <h2>Questions parents ask</h2>
+  <details><summary>Why pay when there are free ideas on Pinterest?</summary><p>If you like searching and saving ideas, you may not need this. Daily Play Cards is for the days you don't want to: the next game is already picked, it uses what's at home, and it gets harder as your child grows. Try five cards free, or <a href="/cards/">read all 180 titles</a> before you decide.</p></details>
+  <details><summary>Who makes this?</summary><p>Daily Play Cards is a small, independent project. The five skill areas are inspired by the <a href="https://headstart.gov/interactive-head-start-early-learning-outcomes-framework-ages-birth-five" rel="noopener">Head Start Early Learning Outcomes Framework</a>, the U.S. guide for ages birth to five. We aren't affiliated with Head Start or any government agency. Write to us at <a href="mailto:hello@dailyplaycards.com">hello@dailyplaycards.com</a> and a real person answers.</p></details>
   <details><summary>Is this "school" for a three-year-old?</summary><p>No. It's guided play. Fifteen minutes of doing something fun together, with a little counting, a few sounds and lots of talking.</p></details>
   <details><summary>My child already knows letters. Will it be too easy?</summary><p>The quiz places your child at the right level, and every card has an easier and a harder version.</p></details>
   <details><summary>Does my child use a screen?</summary><p>No. You read the card on your phone or on paper; your child plays with real things.</p></details>
@@ -314,18 +349,19 @@ footer{padding:30px clamp(20px,5vw,72px);font-size:14px;color:var(--ink2);displa
   <details><summary>Is it religious?</summary><p>No. The cards are secular and fit any family.</p></details>
   <details><summary>What do I get after I pay?</summary><p>Right away: all 180 cards as printable PDFs, the placement quiz, trackers, and your family area, a page on your phone that shows today's card for each child. Everything is on your downloads page and in your order email.</p></details>
   <details><summary>Is there a subscription?</summary><p>No. You pay once and keep everything.</p></details>
+  <details><summary>What if it isn't right for us?</summary><p>Email us within 30 days and we refund the full amount. You don't need to explain why. Here's the <a href="/refund.html">refund policy</a>.</p></details>
   <details><summary>Will you sell my email?</summary><p>Never. We only email you about Daily Play Cards, and you can unsubscribe in one click.</p></details>
 </section>
 
 <section class="final" id="free">
   <h2>Get 5 free cards.</h2>
-  <p>Five real cards from the program, with easier and harder versions and the placement quiz. Free, no card details needed.</p>
-  <a class="btn" href="https://buy.polar.sh/polar_cl_nxEOiWnHmuih2QTqlJoE3y2ZGdM8hg2B58BDX16Ezck" data-lead>Send me the free cards</a>
+  <p>Five real cards from the program, with easier and harder versions and the placement quiz. Free, no credit card needed.</p>
+  <a class="btn" href="/free/">Get 5 free cards</a>
 </section>
 </main>
 <footer>
-  <span>Daily Play Cards is an at-home play program for families. It does not promise specific results; every child learns at their own pace.<br>Payments are handled by Polar, our merchant of record. Questions: hello@dailyplaycards.com</span>
-  <span><a href="/privacy.html">Privacy</a> &nbsp; <a href="/terms.html">Terms</a> &nbsp; <a href="/refund.html">Refund policy</a></span>
+  <span>Daily Play Cards is an at-home play program for families. It does not promise specific results; every child learns at their own pace.<br>Payments are handled by Polar, our merchant of record. Questions: <a href="mailto:hello@dailyplaycards.com">hello@dailyplaycards.com</a></span>
+  <span><a href="/cards/">All 180 cards</a> &nbsp; <a href="/free/">Free cards</a> &nbsp; <a href="/privacy.html">Privacy</a> &nbsp; <a href="/terms.html">Terms</a> &nbsp; <a href="/refund.html">Refund policy</a></span>
 </footer>
 
 <script>
@@ -588,7 +624,7 @@ function playWeek(){wt.forEach(clearTimeout);wt=[];days.forEach(d=>d.classList.r
 new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!board.played){board.played=1;playWeek();}}),{threshold:.4}).observe(board);
 document.getElementById('replay').onclick=playWeek;
 const hdr=document.querySelector('header');const onS=()=>hdr.classList.toggle('scrolled',scrollY>40);addEventListener('scroll',onS,{passive:true});onS();
-document.addEventListener('click',e=>{const a=e.target.closest('[data-lead],[data-buy]');if(!a||!window.fbq)return;const ev=a.hasAttribute('data-buy')?['InitiateCheckout',{value:19,currency:'USD'}]:['Lead',{}];if(e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0){fbq('track',ev[0],ev[1]);return;}e.preventDefault();let gone=false;const go=()=>{if(!gone){gone=true;location.href=a.href;}};fbq('track',ev[0],ev[1],{eventID:ev[0]+'-'+Date.now()});setTimeout(go,400);});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-buy]');if(!a||!window.fbq)return;const ev=['InitiateCheckout',{value:19,currency:'USD'}];if(e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0){fbq('track',ev[0],ev[1]);return;}e.preventDefault();let gone=false;const go=()=>{if(!gone){gone=true;location.href=a.href;}};fbq('track',ev[0],ev[1],{eventID:ev[0]+'-'+Date.now()});setTimeout(go,400);});
 })();
 </script>
 </body>
