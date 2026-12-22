@@ -122,7 +122,7 @@ input[type=email]{width:100%;font:inherit;padding:15px 18px;border:2px solid var
 <script>
 (function(){var f=document.getElementById('f'),er=document.getElementById('er'),b=f.querySelector('button'),q=new URLSearchParams(location.search);
 var src=[q.get('utm_source'),q.get('utm_content')||q.get('v')].filter(Boolean).join('_').toLowerCase().replace(/[^a-z0-9_-]/g,'-').slice(0,60);
-if(src)document.getElementById('src').value=src;
+if(src){document.getElementById('src').value=src;try{sessionStorage.setItem('dpc_src',src)}catch(e){}}
 function fail(t){er.textContent=t;er.hidden=false;b.disabled=false;b.textContent='Send me the 5 cards'}
 f.addEventListener('submit',function(e){e.preventDefault();er.hidden=true;b.disabled=true;b.textContent='Sending...';
 fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
