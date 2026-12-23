@@ -1,1 +1,1 @@
-Temporary branch, empty. Safe to delete.
+Temporary branch, empty and safe to delete.
