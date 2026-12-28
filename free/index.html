@@ -123,7 +123,8 @@ if(src){document.getElementById('src').value=src;try{sessionStorage.setItem('dpc
 function fail(t){er.textContent=t;er.hidden=false;b.disabled=false;b.textContent='Send me the 5 cards'}
 f.addEventListener('submit',function(e){e.preventDefault();er.hidden=true;b.disabled=true;b.textContent='Sending...';
 fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
-if(d&&d.success){location.href='/free/ready.html?r=ml-'+Date.now()+'-'+Math.random().toString(36).slice(2,8)}
+if(d&&d.success){/* Only the provider's name is kept, so the next page can show the right inbox button. */var m=document.getElementById('em').value.trim().toLowerCase().split('@').pop();try{sessionStorage.setItem('dpc_box',/^(gmail|googlemail)\.com$/.test(m)?'gmail':/^(yahoo\.|ymail\.|rocketmail\.)/.test(m)?'yahoo':'')}catch(e){}
+location.href='/free/ready.html?r=ml-'+Date.now()+'-'+Math.random().toString(36).slice(2,8)}
 else fail('That email address didn\'t work. Please check it and try again.')}).catch(function(){fail('Something went wrong on our side. Please try again in a minute.')})})})();
 </script>
 </body>

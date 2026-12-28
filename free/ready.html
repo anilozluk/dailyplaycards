@@ -59,6 +59,10 @@ footer{margin-top:44px;color:var(--ink2);font-size:.9rem}
 .offer h2{margin-top:0}.offer ul{margin:0 0 6px;padding-left:22px}.offer li{margin:5px 0}
 .price{font:800 2.6rem/1 "Baloo 2",sans-serif;margin:16px 0 4px}
 .mid{text-align:center;margin:18px 0 0}
+.next{border-top:2px solid rgba(37,48,71,.14);margin-top:26px;padding-top:20px}
+.next h2{font-size:1.3rem;margin:0 0 6px}.next p{margin:0}
+.btn2{display:block;background:#fff;border:2px solid var(--ink);padding:13px 22px;border-radius:999px;font:700 1.02rem "Figtree",sans-serif;text-align:center;text-decoration:none;margin-top:14px}
+.btn2[hidden]{display:none}.next .fine{margin-top:12px}
 </style>
 </head>
 <body>
@@ -69,7 +73,13 @@ footer{margin-top:44px;color:var(--ink2);font-size:.9rem}
     <h1>Your 5 cards are ready</h1>
     <p class="lead">Open them now and pick one for tonight.</p>
     <a class="btn" href="Daily-Play-Cards-5-Free-Cards.pdf">Open my 5 cards</a>
-    <p class="fine">We also emailed you the link from hello@dailyplaycards.com. If you don't see it, look in Promotions or Spam.</p>
+    <div class="next">
+      <h2>One more game comes by email in 2 days</h2>
+      <p id="tip">We just emailed you the cards too, from hello@dailyplaycards.com. If you don't see that email, look in Spam.</p>
+      <a class="btn2" id="mail" hidden></a>
+      <p class="fine" id="none" role="status" hidden>Nothing opened? Open your email app and look for hello@dailyplaycards.com.</p>
+      <p class="fine" id="how" hidden></p>
+    </div>
   </section>
   <section class="offer">
     <h2>Want the next 175?</h2>
@@ -84,6 +94,23 @@ footer{margin-top:44px;color:var(--ink2);font-size:.9rem}
   </main>
   <footer>Daily Play Cards. Questions: <a href="mailto:hello@dailyplaycards.com">hello@dailyplaycards.com</a>. <a href="/privacy.html">Privacy</a>, <a href="/terms.html">Terms</a>, <a href="/refund.html">Refunds</a>.</footer>
 </div>
+<script>
+/* Inbox button. Phones open the mail app, computers open a search for our email. */
+(function(){var b='';try{b=sessionStorage.getItem('dpc_box')||''}catch(e){}
+var M={gmail:['Gmail','googlegmail://','com.google.android.gm','https://mail.google.com/mail/u/0/#search/from%3Ahello%40dailyplaycards.com+in%3Aanywhere'],
+yahoo:['Yahoo Mail','ymail://','com.yahoo.mobile.client.android.mail','https://mail.yahoo.com/d/search/keyword=from:hello%40dailyplaycards.com']};
+if(!M.hasOwnProperty(b))return;
+var m=M[b],u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1,and=/Android/.test(u),
+a=document.getElementById('mail'),none=document.getElementById('none'),left=false;
+if(b==='gmail'){var how=document.getElementById('how');how.textContent='To move it, '+(ios||and?'open the email, tap the three dots at the top, then Move to, then Primary.':'drag the email to the Primary tab.');how.hidden=false;
+document.getElementById('tip').textContent='We just emailed you the cards too. Look in Promotions and move our email to Primary, so you see the next game.'}
+a.textContent='Open '+m[0];a.hidden=false;
+if(!ios&&!and){a.href=m[3];a.target='_blank';a.rel='noopener';return}
+a.href=ios?m[1]:'intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10000000;package='+m[2]+';S.browser_fallback_url='+encodeURIComponent('https://dailyplaycards.com/free/ready.html#mail')+';end';
+document.addEventListener('visibilitychange',function(){if(document.hidden)left=true});
+a.addEventListener('click',function(){left=false;setTimeout(function(){if(!left)none.hidden=false},1800)});
+if(location.hash==='#mail')none.hidden=false})();
+</script>
 <script>(function(){var s='site';try{var q=new URLSearchParams(location.search);s=[q.get('utm_source'),q.get('utm_content')].filter(Boolean).join('_').toLowerCase().replace(/[^a-z0-9_-]/g,'-').slice(0,60)||sessionStorage.getItem('dpc_src')||s;sessionStorage.setItem('dpc_src',s)}catch(e){}document.querySelectorAll('[data-buy]').forEach(function(a){a.href+='&utm_source='+encodeURIComponent(s)+'&utm_content='+encodeURIComponent(location.pathname.replace(/[^a-z]/g,'')||'home')})})();document.addEventListener('click',function(e){var a=e.target.closest('[data-buy]');if(!a||!window.fbq||e.metaKey||e.ctrlKey||e.button!==0)return;e.preventDefault();var gone=false,go=function(){if(!gone){gone=true;location.href=a.href}};fbq('track','InitiateCheckout',{value:19,currency:'USD'},{eventID:'ic-'+Date.now()});setTimeout(go,400)});</script>
 </body>
 </html>
