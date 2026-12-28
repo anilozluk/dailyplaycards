@@ -75,10 +75,10 @@ footer{margin-top:44px;color:var(--ink2);font-size:.9rem}
     <a class="btn" href="Daily-Play-Cards-5-Free-Cards.pdf">Open my 5 cards</a>
     <div class="next">
       <h2>One more game comes by email in 2 days</h2>
-      <p id="tip">We just emailed you the cards too, from hello@dailyplaycards.com. If you don't see that email, look in Spam.</p>
+      <p>We just emailed you the cards too. The subject is &ldquo;Your file is ready: 5&nbsp;play cards&rdquo;.</p>
       <a class="btn2" id="mail" hidden></a>
       <p class="fine" id="none" role="status" hidden>Nothing opened? Open your email app and look for hello@dailyplaycards.com.</p>
-      <p class="fine" id="how" hidden></p>
+      <p class="fine" id="how">Not in your inbox? Look in Spam.</p>
     </div>
   </section>
   <section class="offer">
@@ -102,8 +102,7 @@ yahoo:['Yahoo Mail','ymail://','com.yahoo.mobile.client.android.mail','https://m
 if(!M.hasOwnProperty(b))return;
 var m=M[b],u=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(u)||/Macintosh/.test(u)&&navigator.maxTouchPoints>1,and=/Android/.test(u),
 a=document.getElementById('mail'),none=document.getElementById('none'),left=false;
-if(b==='gmail'){var how=document.getElementById('how');how.textContent='To move it, '+(ios||and?'open the email, tap the three dots at the top, then Move to, then Primary.':'drag the email to the Primary tab.');how.hidden=false;
-document.getElementById('tip').textContent='We just emailed you the cards too. Look in Promotions and move our email to Primary, so you see the next game.'}
+if(b==='gmail')document.getElementById('how').textContent='Not in your inbox? Look in Updates, Promotions or Spam.';
 a.textContent='Open '+m[0];a.hidden=false;
 if(!ios&&!and){a.href=m[3];a.target='_blank';a.rel='noopener';return}
 a.href=ios?m[1]:'intent:#Intent;action=android.intent.action.MAIN;category=android.intent.category.LAUNCHER;launchFlags=0x10000000;package='+m[2]+';S.browser_fallback_url='+encodeURIComponent('https://dailyplaycards.com/free/ready.html#mail')+';end';
